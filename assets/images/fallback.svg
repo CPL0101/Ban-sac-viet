@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#8A6448"/>
+      <stop offset="1" stop-color="#2C1A11"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g fill="none" stroke="#C88A4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="M330 230h140"/>
+    <path d="M345 230l14 70h82l14-70"/>
+    <path d="M375 300v18M425 300v18"/>
+    <path d="M320 330h160l-14 84a24 24 0 0 1-24 20H358a24 24 0 0 1-24-20z"/>
+    <path d="M400 186c-10-12 10-20 0-34M430 190c-8-10 8-16 0-28M370 190c-8-10 8-16 0-28" stroke-width="4" opacity=".6"/>
+  </g>
+  <text x="400" y="490" text-anchor="middle" font-family="Georgia, serif" font-size="26" letter-spacing="6" fill="#F7F3EB" opacity=".85">BẢN SẮC VIỆT</text>
+</svg>

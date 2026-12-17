@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thực đơn 9 món cà phê bản địa, gợi ý theo tâm trạng và giỏ hàng đặt món nhanh.">
+  <meta name="theme-color" content="#2C1A11">
+  <title data-i18n="title.menu">Thực đơn & Đặt món | BẢN SẮC VIỆT Coffee</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%232C1A11'/%3E%3Cpath d='M14 12h20l-3 12H17zM10 27h28M15 33h18l-2 8H17z' fill='none' stroke='%23C88A4B' stroke-width='2.6' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="menu">
+  <a class="skip-link" href="#main" data-i18n="common.skip">Bỏ qua tới nội dung chính</a>
+
+  <!-- ===== GLOBAL NAVIGATION (Sticky Header) ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="BẢN SẮC VIỆT Coffee">
+        <svg class="brand__logo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5.5h10"/><path d="M14 9h20"/><path d="M15.5 12h17l-3 12h-11z"/><path d="M9 26.5h30"/><path d="M24 29v3" stroke-width="2.6"/><path d="M13 34h22l-2.2 7.2a3 3 0 0 1-2.9 2.1H18.1a3 3 0 0 1-2.9-2.1z"/><path d="M35 36h2.5a2.5 2.5 0 0 1 0 5H34"/><path d="M20 17.5c2 1.5 6 1.5 8 0" stroke="#C88A4B"/></svg>
+        <span class="brand__text">
+          <span class="brand__name">BẢN SẮC VIỆT</span>
+          <span class="brand__sub">Coffee</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Điều hướng chính">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" data-i18n="nav.home">Trang chủ</a></li>
+          <li><a class="nav__link" href="about.html" data-i18n="nav.about">Về nhóm</a></li>
+          <li><a class="nav__link" href="detail.html" data-i18n="nav.detail">Khám phá</a></li>
+          <li><a class="nav__link is-active" href="menu.html" aria-current="page" data-i18n="nav.menu">Thực đơn</a></li>
+          <li><a class="nav__link" href="contact.html" data-i18n="nav.contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Chuyển ngôn ngữ VI / EN">
+          <span data-lang="vi" class="is-active">VI</span>
+          <span data-lang="en">EN</span>
+        </button>
+        <button class="icon-btn js-open-cart" type="button" aria-label="Giỏ hàng" data-i18n-aria="common.cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L20.5 8H6.2"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>
+          <span class="cart-badge js-cart-count">0</span>
+        </button>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Menu">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== PAGE HERO + BREADCRUMB ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html" data-i18n="nav.home">Trang chủ</a></li>
+            <li><span aria-current="page" data-i18n="nav.menu">Thực đơn</span></li>
+          </ol>
+        </nav>
+        <p class="eyebrow" data-i18n="menu.hero.eyebrow">9 món • 3 nhóm • Đặt món không cần tài khoản</p>
+        <h1 data-i18n="menu.hero.title">Thực Đơn Bản Sắc Việt</h1>
+        <p class="lead" data-i18n="menu.hero.text">Chọn theo tâm trạng, tìm theo hương vị hoặc lướt qua từng nhóm. Bấm vào ly bất kỳ để xem câu chuyện hạt và tùy chỉnh theo khẩu vị của bạn.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <!-- ===== 1. MOOD SELECTOR ===== -->
+        <div class="mood-panel reveal" aria-labelledby="mood-panel-title">
+          <div class="mood-panel__head">
+            <div>
+              <p class="eyebrow" data-i18n="menu.mood.eyebrow">Gợi ý theo tâm trạng</p>
+              <h2 id="mood-panel-title" class="mb-0" data-i18n="menu.mood.title">Hôm nay bạn cần gì từ một ly cà phê?</h2>
+            </div>
+          </div>
+          <div class="pill-group" id="moodGroup" role="group" aria-label="Chọn tâm trạng">
+            <button class="pill" type="button" data-mood="awake" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span data-i18n="mood.awake">Cần tỉnh táo</span></button>
+            <button class="pill" type="button" data-mood="relax" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c-8 0-14 5-14 14v2"/><path d="M6 14h8M9 10h8"/><path d="M20 4c0 7-4 12-11 12"/></svg><span data-i18n="mood.relax">Nhẹ nhàng thư giãn</span></button>
+            <button class="pill" type="button" data-mood="sweet" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></svg><span data-i18n="mood.sweet">Cần chút ngọt ngào</span></button>
+            <button class="pill" type="button" data-mood="explore" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span data-i18n="mood.explore">Thích trải nghiệm mới</span></button>
+            <button class="pill" type="button" data-mood="focus" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg><span data-i18n="mood.focus">Cân bằng làm việc</span></button>
+          </div>
+          <div class="mood-result" id="moodResult" aria-live="polite"></div>
+        </div>
+
+        <!-- ===== 2. TOOLBAR: TÌM KIẾM + SẮP XẾP ===== -->
+        <div class="toolbar" role="search">
+          <div class="search-field">
+            <label for="menuSearch" class="visually-hidden" data-i18n="menu.search.label">Tìm kiếm món</label>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input class="input" type="search" id="menuSearch" placeholder="Tìm theo tên, nguyên liệu, hương vị…" data-i18n-placeholder="menu.search.placeholder" autocomplete="off">
+          </div>
+          <div>
+            <label for="menuSort" class="visually-hidden" data-i18n="menu.sort.label">Sắp xếp</label>
+            <select class="select" id="menuSort">
+              <option value="default" data-i18n="menu.sort.default">Mặc định</option>
+              <option value="price-asc" data-i18n="menu.sort.priceAsc">Giá tăng dần</option>
+              <option value="price-desc" data-i18n="menu.sort.priceDesc">Giá giảm dần</option>
+              <option value="body-desc" data-i18n="menu.sort.bodyDesc">Độ đậm giảm dần</option>
+            </select>
+          </div>
+          <p class="toolbar__meta mb-0" id="menuMeta" aria-live="polite"></p>
+          <nav class="cat-nav" aria-label="Nhóm món">
+            <a class="chip" href="#group-1"><span data-i18n="menu.group1.short">Phin Truyền Thống</span></a>
+            <a class="chip" href="#group-2"><span data-i18n="menu.group2.short">Sáng Tạo Bản Địa</span></a>
+            <a class="chip" href="#group-3"><span data-i18n="menu.group3.short">Pha Máy &amp; Ủ Lạnh</span></a>
+          </nav>
+        </div>
+
+        <!-- ===== 3. DANH MỤC 9 MÓN (render bằng JS từ dữ liệu PRODUCTS) ===== -->
+        <div id="menuGroups">
+          <section class="menu-group" id="group-1" data-group="1" aria-labelledby="group-1-title">
+            <header class="menu-group__head">
+              <span class="menu-group__num" aria-hidden="true">01</span>
+              <h2 id="group-1-title" data-i18n="menu.group1.title">Cà phê Phin Truyền Thống</h2>
+              <p data-i18n="menu.group1.text">Nhịp phin chậm, vị đậm nguyên bản</p>
+            </header>
+            <div class="product-grid" data-cat="1"></div>
+          </section>
+          <section class="menu-group" id="group-2" data-group="2" aria-labelledby="group-2-title">
+            <header class="menu-group__head">
+              <span class="menu-group__num" aria-hidden="true">02</span>
+              <h2 id="group-2-title" data-i18n="menu.group2.title">Thức Uống Sáng Tạo Bản Địa</h2>
+              <p data-i18n="menu.group2.text">Muối biển, trứng gà, cốt dừa — rất Việt</p>
+            </header>
+            <div class="product-grid" data-cat="2"></div>
+          </section>
+          <section class="menu-group" id="group-3" data-group="3" aria-labelledby="group-3-title">
+            <header class="menu-group__head">
+              <span class="menu-group__num" aria-hidden="true">03</span>
+              <h2 id="group-3-title" data-i18n="menu.group3.title">Cà phê Pha Máy &amp; Ủ Lạnh Hạt Việt</h2>
+              <p data-i18n="menu.group3.text">Arabica thanh nhẹ, hiện đại mà vẫn bản địa</p>
+            </header>
+            <div class="product-grid" data-cat="3"></div>
+          </section>
+        </div>
+
+        <div class="empty-state" id="menuEmpty">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.6.8.6 1.7 0 2.5M12 2.5c-.6.8.6 1.7 0 2.5"/></svg>
+          <p class="mb-0" data-i18n="menu.empty">Không tìm thấy món phù hợp. Hãy thử từ khóa khác như “sữa”, “muối” hoặc “Arabica”.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== SUPPLEMENTAL NAVIGATION (Footer) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="footer-brand" aria-labelledby="footer-about">
+          <a class="brand" href="index.html" aria-label="BẢN SẮC VIỆT Coffee">
+            <svg class="brand__logo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5.5h10"/><path d="M14 9h20"/><path d="M15.5 12h17l-3 12h-11z"/><path d="M9 26.5h30"/><path d="M24 29v3" stroke-width="2.6"/><path d="M13 34h22l-2.2 7.2a3 3 0 0 1-2.9 2.1H18.1a3 3 0 0 1-2.9-2.1z"/><path d="M35 36h2.5a2.5 2.5 0 0 1 0 5H34"/><path d="M20 17.5c2 1.5 6 1.5 8 0" stroke="#C88A4B"/></svg>
+            <span class="brand__text">
+              <span class="brand__name">BẢN SẮC VIỆT</span>
+              <span class="brand__sub">Coffee</span>
+            </span>
+          </a>
+          <h2 id="footer-about" class="visually-hidden" data-i18n="footer.aboutTitle">Giới thiệu</h2>
+          <p data-i18n="footer.about">Không gian số kể chuyện văn hóa cà phê bản địa Việt Nam — từ đất đỏ bazan Tây Nguyên, sương mù Cầu Đất đến giọt phin chậm rãi nơi phố thị. Đồ án cuối kỳ môn Thiết kế Web Cơ bản — Nhóm 5.</p>
+        </section>
+
+        <nav aria-labelledby="footer-links">
+          <h2 id="footer-links" data-i18n="footer.links">Liên kết nhanh</h2>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">Trang chủ</a></li>
+            <li><a href="about.html" data-i18n="nav.about">Về nhóm</a></li>
+            <li><a href="detail.html" data-i18n="nav.detail">Khám phá</a></li>
+            <li><a href="menu.html" data-i18n="nav.menu">Thực đơn</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Liên hệ</a></li>
+          </ul>
+        </nav>
+
+        <section aria-labelledby="footer-visit">
+          <h2 id="footer-visit" data-i18n="footer.visit">Ghé thăm chúng tôi</h2>
+          <ul class="footer-info">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="footer.hours">Mở cửa 07:00 – 22:00, tất cả các ngày trong tuần</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="footer.address">68 Lê Thánh Tôn, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:0909686868">0909 68 68 68</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:xinchao@bansacviet.coffee">xinchao@bansacviet.coffee</a></li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0" data-i18n="footer.copy">© 2026 BẢN SẮC VIỆT Coffee — Đồ án Thiết kế Web Cơ bản, Nhóm 5 (D24CQPT01-N).</p>
+        <p class="mb-0" data-i18n="footer.made">Thiết kế &amp; lập trình thủ công bằng HTML5 · CSS3 · Vanilla JS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Nút cuộn lên đầu trang & Giỏ hàng nổi (Mobile) -->
+  <button class="scroll-top" id="scrollTop" type="button" aria-label="Lên đầu trang" data-i18n-aria="common.top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+  <button class="floating-cart js-open-cart" type="button" aria-label="Giỏ hàng" data-i18n-aria="common.cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L20.5 8H6.2"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="cart-badge js-cart-count">0</span></button>
+</body>
+</html>
