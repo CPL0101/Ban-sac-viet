@@ -10,3 +10,4 @@ regions/cau-dat.jpg | Coffea canephora 1 at Aanakkulam.jpg | Jeevan Jose, Kerala
 beans/arabica.jpg | Coffee cherries on bush at Fairview Estate, Kiambu, KE.jpg | Daniel Case | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Coffee_cherries_on_bush_at_Fairview_Estate,_Kiambu,_KE.jpg
 banner/kham-pha.jpg | Beans Drying Coffee Robusta Balamuri Coorg Feb24 A7C 09491.jpg | Timothy A. Gonsalves | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Beans_Drying_Coffee_Robusta_Balamuri_Coorg_Feb24_A7C_09491.jpg
 banner/ve-nhom.jpg | Roasted arabica coffee beans Minca.jpg | Roger Burger | CC0 | https://commons.wikimedia.org/wiki/File:Roasted_arabica_coffee_beans_Minca.jpg
+beans/phoi-tron.jpg | Coffee beans roasted.jpg | Sridhar Rao | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Coffee_beans_roasted.jpg
