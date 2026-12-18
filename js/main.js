@@ -88,8 +88,12 @@ const ICON = {
 const CATEGORIES = {
   1: { vi: 'Cà phê Phin Truyền Thống', en: 'Traditional Phin Coffee' },
   2: { vi: 'Thức Uống Sáng Tạo Bản Địa', en: 'Local Signature Creations' },
-  3: { vi: 'Pha Máy & Ủ Lạnh Hạt Việt', en: 'Espresso & Cold Brew' }
+  3: { vi: 'Pha Máy & Ủ Lạnh Hạt Việt', en: 'Espresso & Cold Brew' },
+  4: { vi: 'Hạt Cà Phê Rang Mộc', en: 'Roasted Coffee Beans' }
 };
+
+/* Các độ xay cho sản phẩm hạt cà phê */
+const GRINDS = ['whole', 'phin', 'espresso'];
 
 const BADGES = {
   signature: { vi: 'Signature Việt', en: 'Vietnamese Signature', tone: '' },
@@ -292,6 +296,91 @@ const PRODUCTS = [
       en: 'Taste the foam first, then sip slowly. Perfect for focused afternoon work.'
     },
     tags: 'latte sua tuoi milk espresso foam can bang balanced'
+  },
+  /* ----- Nhóm 4: Hạt cà phê (kind: 'bean' — chọn khối lượng & độ xay thay cho đường/đá) ----- */
+  {
+    id: 'hat-robusta',
+    cat: 4,
+    kind: 'bean',
+    img: 'assets/images/beans/robusta.jpg',
+    name: { vi: 'Hạt Fine Robusta Đắk Lắk', en: 'Dak Lak Fine Robusta Beans' },
+    prices: { '250g': 120000, '500g': 220000 },
+    badges: ['signature'],
+    profile: { bitter: 4, acid: 1, sweet: 3, body: 5 },
+    sweetType: 'after',
+    bean: { vi: 'Fine Robusta chế biến Honey · Rang Đậm vừa', en: 'Honey-processed Fine Robusta · Medium-Dark roast' },
+    story: {
+      vi: 'Chính loại hạt làm nên ly Đen Phin của quán: Fine Robusta Krông Năng, đậm, chắc và hậu ngọt như mật mía.',
+      en: 'The very beans behind our Black Phin: Krong Nang Fine Robusta — bold, dense and finishing like molasses.'
+    },
+    howTo: {
+      vi: 'Pha phin 20g cà phê với 90ml nước 92–96°C, ủ 30 giây rồi châm đầy. Hợp uống đen đá hoặc sữa đá.',
+      en: 'Brew 20g in a phin with 90ml of water at 92–96°C; bloom for 30 seconds, then top up. Great black or with condensed milk over ice.'
+    },
+    tags: 'hat robusta dak lak beans ca phe hat rang dam phin'
+  },
+  {
+    id: 'hat-arabica',
+    cat: 4,
+    kind: 'bean',
+    img: 'assets/images/beans/arabica.jpg',
+    name: { vi: 'Hạt Arabica Cầu Đất', en: 'Cau Dat Arabica Beans' },
+    prices: { '250g': 165000, '500g': 310000 },
+    badges: ['light'],
+    profile: { bitter: 2, acid: 4, sweet: 3, body: 2 },
+    sweetType: 'after',
+    bean: { vi: 'Arabica Bourbon Cầu Đất · Rang Sáng vừa', en: 'Cau Dat Bourbon Arabica · Light-Medium roast' },
+    story: {
+      vi: 'Arabica Bourbon từ cao nguyên sương mù Cầu Đất, thơm nốt cam, mơ và hậu ngọt mật ong, vị chua thanh dễ chịu.',
+      en: 'Bourbon Arabica from the misty Cau Dat plateau, with notes of orange, apricot and a honey finish.'
+    },
+    howTo: {
+      vi: 'Hợp pha pour-over, pha máy hoặc cold brew. Dùng nước 90–92°C để giữ trọn hương trái cây.',
+      en: 'Ideal for pour-over, espresso or cold brew. Use water at 90–92°C to keep the fruity aromas.'
+    },
+    tags: 'hat arabica cau dat da lat beans ca phe hat chua thanh pour over'
+  },
+  {
+    id: 'hat-culi',
+    cat: 4,
+    kind: 'bean',
+    img: 'assets/images/beans/culi.jpg',
+    name: { vi: 'Hạt Culi Robusta', en: 'Culi Robusta Peaberry Beans' },
+    prices: { '250g': 135000, '500g': 250000 },
+    badges: ['heritage'],
+    profile: { bitter: 5, acid: 1, sweet: 2, body: 5 },
+    sweetType: 'after',
+    bean: { vi: 'Hạt Culi (một nhân tròn) · Rang Đậm', en: 'Peaberry (single round bean) · Dark roast' },
+    story: {
+      vi: 'Hạt Culi tròn đều, chỉ chiếm vài phần trăm mỗi mùa thu hoạch. Vị đắng sâu, đậm đặc, rất hợp gu cà phê truyền thống.',
+      en: 'Round peaberries make up only a few percent of each harvest. Deeply bitter and intense — perfect for traditional tastes.'
+    },
+    howTo: {
+      vi: 'Pha phin hoặc pha máy đều ngon. Thêm chút sữa đặc để cân bằng vị đắng mạnh.',
+      en: 'Excellent in a phin or espresso machine. Add a little condensed milk to balance its strong bitterness.'
+    },
+    tags: 'hat culi peaberry robusta beans ca phe hat dang dam'
+  },
+  {
+    id: 'hat-phoi-tron',
+    cat: 4,
+    kind: 'bean',
+    img: 'assets/images/beans/phoi-tron.jpg',
+    name: { vi: 'Hạt Phối Trộn Sài Gòn', en: 'Saigon House Blend Beans' },
+    prices: { '250g': 125000, '500g': 235000 },
+    badges: ['best'],
+    profile: { bitter: 4, acid: 2, sweet: 3, body: 4 },
+    sweetType: 'after',
+    bean: { vi: '80% Fine Robusta + 20% Arabica · Rang Đậm', en: '80% Fine Robusta + 20% Arabica · Dark roast' },
+    story: {
+      vi: 'Công thức phối trộn dùng cho ly Sữa Đá của quán: đậm từ Robusta, thơm từ Arabica, hòa quyện trọn vẹn cùng sữa đặc.',
+      en: 'The blend behind our Iced Milk Coffee: strength from Robusta, aroma from Arabica, made to marry with condensed milk.'
+    },
+    howTo: {
+      vi: 'Pha phin 25g cà phê, khuấy cùng 20ml sữa đặc rồi rót qua ly đá để có ly sữa đá chuẩn vị Sài Gòn.',
+      en: 'Brew 25g in a phin, stir with 20ml of condensed milk and pour over ice for a true Saigon iced milk coffee.'
+    },
+    tags: 'hat phoi tron blend sai gon beans ca phe hat sua da'
   }
 ];
 
@@ -351,11 +440,18 @@ const UI = {
     qty: 'Số lượng',
     note: 'Ghi chú riêng cho ly',
     notePh: 'Vd: ít ngọt hơn, thêm sữa riêng…',
-    story: 'Câu chuyện nguồn gốc hạt',
+    howToBean: 'Cách pha gợi ý',
+    customizeBean: 'Chọn quy cách',
+    weight: 'Khối lượng',
+    grind: 'Độ xay',
+    grind_whole: 'Nguyên hạt',
+    grind_phin: 'Xay pha phin',
+    grind_espresso: 'Xay pha máy',
+    shareBean: 'Chia sẻ liên kết sản phẩm',
+    notePhBean: 'Vd: đóng gói làm quà…',
     flavor: 'Hồ sơ hương vị',
     howTo: 'Cách thưởng thức',
     customize: 'Tùy chỉnh ly của bạn',
-    beanStory: 'Đọc câu chuyện hạt',
     share: 'Chia sẻ liên kết món',
     linkCopied: 'Đã sao chép liên kết món!',
     linkFailed: 'Không thể sao chép, hãy copy thủ công: ',
@@ -396,7 +492,6 @@ const UI = {
     counter: 'Tại quầy',
     customer: 'Khách hàng',
     tableNo: 'Số bàn',
-    showing: (shown, total) => `Hiển thị <strong>${shown}</strong> / ${total} món`,
     moodFor: 'Gợi ý dành cho bạn',
     viewAll: 'Xem tất cả',
     addBoth: 'Thêm cả 2 vào giỏ',
@@ -426,11 +521,18 @@ const UI = {
     qty: 'Quantity',
     note: 'Note for this cup',
     notePh: 'E.g. less sweet, milk on the side…',
-    story: 'Bean origin story',
+    howToBean: 'Suggested brew',
+    customizeBean: 'Choose your pack',
+    weight: 'Weight',
+    grind: 'Grind',
+    grind_whole: 'Whole bean',
+    grind_phin: 'Ground for phin',
+    grind_espresso: 'Ground for espresso',
+    shareBean: 'Share this product',
+    notePhBean: 'E.g. gift wrapping…',
     flavor: 'Flavour profile',
     howTo: 'How to enjoy',
     customize: 'Customise your cup',
-    beanStory: 'Read the bean story',
     share: 'Share this drink',
     linkCopied: 'Drink link copied!',
     linkFailed: 'Could not copy, please copy manually: ',
@@ -471,7 +573,6 @@ const UI = {
     counter: 'At the counter',
     customer: 'Customer',
     tableNo: 'Table',
-    showing: (shown, total) => `Showing <strong>${shown}</strong> / ${total} drinks`,
     moodFor: 'Picked for you',
     viewAll: 'View all',
     addBoth: 'Add both to cart',
@@ -715,11 +816,10 @@ const EN = {
   'detail.cta': 'Choose your cup on the Menu',
 
   /* Thực đơn */
-  'menu.hero.eyebrow': '9 drinks • 3 groups • No account needed',
+  'menu.hero.eyebrow': '9 drinks • 4 bean packs • No account needed',
   'menu.hero.title': 'The Ban Sac Viet Menu',
-  'menu.hero.text': 'Choose by mood, search by flavour or browse each group. Tap any cup to read its bean story and customise it to your taste.',
-  'menu.mood.eyebrow': 'Mood-based picks',
-  'menu.mood.title': 'What do you need from a coffee today?',
+  'menu.hero.text': 'Choose by mood, search by flavour or browse each group. Tap any item to customise it to your taste.',
+  'menu.mood.title': 'What do you need today?',
   'menu.search.label': 'Search drinks',
   'menu.search.placeholder': 'Search by name, ingredient, flavour…',
   'menu.sort.label': 'Sort',
@@ -731,11 +831,10 @@ const EN = {
   'menu.group2.short': 'Local Creations',
   'menu.group3.short': 'Espresso &amp; Cold Brew',
   'menu.group1.title': 'Traditional Phin Coffee',
-  'menu.group1.text': 'Slow phin drip, bold and authentic',
   'menu.group2.title': 'Local Signature Creations',
-  'menu.group2.text': 'Sea salt, egg, coconut — truly Vietnamese',
   'menu.group3.title': 'Vietnamese Espresso &amp; Cold Brew',
-  'menu.group3.text': 'Light Arabica, modern yet local',
+  'menu.group4.short': 'Coffee beans',
+  'menu.group4.title': 'Coffee Beans',
   'menu.empty': 'No matching drinks. Try keywords like “milk”, “salt” or “Arabica”.',
 
   /* Liên hệ */
@@ -1132,11 +1231,16 @@ function badgesHtml(product) {
   }).join('');
 }
 
+const isBean = (product) => Boolean(product && product.kind === 'bean');
+
 function basePrice(product) {
-  return product.prices.STD || product.prices.M;
+  return product.prices.STD || product.prices.M || product.prices['250g'];
 }
 
 function priceHtml(product) {
+  if (isBean(product)) {
+    return `${formatPrice(product.prices['250g'])} <small>250g · 500g ${formatPrice(product.prices['500g'])}</small>`;
+  }
   if (product.prices.STD) {
     return `${formatPrice(product.prices.STD)} <small>${t('sizeStd')} · ${t('hot')}</small>`;
   }
@@ -1207,14 +1311,16 @@ function openProduct(id) {
   const product = findProduct(id);
   if (!product) return;
   if (isDrawerOpen()) closeCart(false);
-  state.pd = {
-    id,
-    size: product.prices.STD ? 'STD' : 'M',
-    sugar: 100,
-    ice: product.hotOnly ? 0 : 100,
-    qty: 1,
-    note: ''
-  };
+  state.pd = isBean(product)
+    ? { id, size: '250g', grind: 'phin', qty: 1, note: '' }
+    : {
+      id,
+      size: product.prices.STD ? 'STD' : 'M',
+      sugar: 100,
+      ice: product.hotOnly ? 0 : 100,
+      qty: 1,
+      note: ''
+    };
   renderProductModal();
   openModal($('#productModal'));
 }
@@ -1238,46 +1344,31 @@ function renderProductModal() {
   const product = findProduct(state.pd.id);
   const pd = state.pd;
   const name = tx(product.name);
-
-  const sizeOptions = product.prices.STD
-    ? [{ value: 'STD', label: t('sizeStd'), extra: formatPrice(product.prices.STD) }]
-    : [
-      { value: 'M', label: 'M', extra: formatPrice(product.prices.M) },
-      { value: 'L', label: 'L', extra: formatPrice(product.prices.L) }
-    ];
+  const bean = isBean(product);
   const pct = [0, 50, 100].map((v) => ({ value: v, label: `${v}%` }));
-  const iceOptions = product.hotOnly ? [{ value: 0, label: t('hot') }] : pct;
 
-  body.innerHTML = `
-    <div class="pd">
-      <div class="pd__media">
-        <img src="${product.img}" alt="${name}">
-        <span class="product-card__badges">${badgesHtml(product)}</span>
-      </div>
-      <div class="pd__body">
-        <p class="eyebrow">${tx(CATEGORIES[product.cat])}</p>
-        <h2 class="pd__title" id="pdTitle">${name}</h2>
-        <p class="pd__bean">${tx(product.bean)}</p>
-        <div class="pd__links">
-          <a class="context-link" href="${product.beanLink}">${ICON.book}<span>${t('beanStory')}</span></a>
-          <button class="context-link" type="button" id="pdShare">${ICON.share}<span>${t('share')}</span></button>
-        </div>
-
-        <section class="pd__section pd__section--first">
-          <h3>${t('story')}</h3>
-          <p>${tx(product.story)}</p>
-        </section>
-        <section class="pd__section">
-          <h3>${t('flavor')}</h3>
-          <div class="pd__meters">${metersHtml(product)}</div>
-        </section>
-        <section class="pd__section">
-          <h3>${t('howTo')}</h3>
-          <p>${tx(product.howTo)}</p>
-        </section>
-
-        <section class="pd__section">
-          <h3>${t('customize')}</h3>
+  let options;
+  if (bean) {
+    const weights = ['250g', '500g'].map((w) => ({ value: w, label: w, extra: formatPrice(product.prices[w]) }));
+    const grinds = GRINDS.map((g) => ({ value: g, label: t(`grind_${g}`) }));
+    options = `
+          <div class="option-group">
+            <span class="option-group__label">${t('weight')}</span>
+            ${segHtml('size', weights, pd.size)}
+          </div>
+          <div class="option-group">
+            <span class="option-group__label">${t('grind')}</span>
+            ${segHtml('grind', grinds, pd.grind)}
+          </div>`;
+  } else {
+    const sizeOptions = product.prices.STD
+      ? [{ value: 'STD', label: t('sizeStd'), extra: formatPrice(product.prices.STD) }]
+      : [
+        { value: 'M', label: 'M', extra: formatPrice(product.prices.M) },
+        { value: 'L', label: 'L', extra: formatPrice(product.prices.L) }
+      ];
+    const iceOptions = product.hotOnly ? [{ value: 0, label: t('hot') }] : pct;
+    options = `
           <div class="option-group">
             <span class="option-group__label">${t('size')}</span>
             ${segHtml('size', sizeOptions, pd.size)}
@@ -1289,7 +1380,33 @@ function renderProductModal() {
           <div class="option-group">
             <span class="option-group__label">${t('ice')} ${product.hotOnly ? `<small>— ${t('hotOnly')}</small>` : ''}</span>
             ${segHtml('ice', iceOptions, pd.ice)}
-          </div>
+          </div>`;
+  }
+
+  body.innerHTML = `
+    <div class="pd">
+      <div class="pd__media">
+        <img src="${product.img}" alt="${name}">
+        <span class="product-card__badges">${badgesHtml(product)}</span>
+        <section class="pd__howto">
+          <h3>${bean ? t('howToBean') : t('howTo')}</h3>
+          <p>${tx(product.howTo)}</p>
+        </section>
+      </div>
+      <div class="pd__body">
+        <p class="eyebrow">${tx(CATEGORIES[product.cat])}</p>
+        <h2 class="pd__title" id="pdTitle">${name}</h2>
+        <p class="pd__intro">${tx(product.story)}</p>
+        <p class="pd__bean">${tx(product.bean)}</p>
+
+        <section class="pd__section">
+          <h3>${t('flavor')}</h3>
+          <div class="pd__meters">${metersHtml(product)}</div>
+        </section>
+
+        <section class="pd__section">
+          <h3>${bean ? t('customizeBean') : t('customize')}</h3>
+          ${options}
           <div class="option-group">
             <span class="option-group__label" id="pdQtyLabel">${t('qty')}</span>
             <div class="qty qty--lg" role="group" aria-labelledby="pdQtyLabel">
@@ -1300,7 +1417,7 @@ function renderProductModal() {
           </div>
           <div class="field">
             <label for="pdNote">${t('note')}</label>
-            <textarea class="textarea textarea--sm" id="pdNote" maxlength="120" placeholder="${t('notePh')}">${escapeHtml(pd.note)}</textarea>
+            <textarea class="textarea textarea--sm" id="pdNote" maxlength="120" placeholder="${bean ? t('notePhBean') : t('notePh')}">${escapeHtml(pd.note)}</textarea>
           </div>
         </section>
 
@@ -1311,6 +1428,7 @@ function renderProductModal() {
             <button class="btn btn--outline" type="button" id="pdAdd">${ICON.cart}<span>${t('addToCart')}</span></button>
             <button class="btn btn--primary" type="button" id="pdBuy">${t('buyNow')}</button>
           </div>
+          <button class="context-link pd__share" type="button" id="pdShare">${ICON.share}<span>${bean ? t('shareBean') : t('share')}</span></button>
         </div>
       </div>
     </div>`;
@@ -1333,6 +1451,7 @@ function bindProductModal() {
     if (input.name === 'pd-size') state.pd.size = input.value;
     if (input.name === 'pd-sugar') state.pd.sugar = Number(input.value);
     if (input.name === 'pd-ice') state.pd.ice = Number(input.value);
+    if (input.name === 'pd-grind') state.pd.grind = input.value;
     updateTotal();
   }
   /* Gỡ listener cũ khi render lại để tránh gắn trùng */
@@ -1392,7 +1511,7 @@ function shareProduct(id) {
 }
 
 /* ===== 09. GIỎ HÀNG ===== */
-const cartKey = (item) => [item.id, item.size, item.sugar, item.ice, (item.note || '').trim()].join('|');
+const cartKey = (item) => [item.id, item.size, item.sugar, item.ice, item.grind, (item.note || '').trim()].join('|');
 
 function saveCart() {
   storage.set(STORAGE_KEYS.cart, state.cart);
@@ -1419,14 +1538,24 @@ function computeTotals() {
 function addToCart(options, notify = true) {
   const product = findProduct(options.id);
   if (!product) return;
-  const item = {
-    id: options.id,
-    size: options.size || (product.prices.STD ? 'STD' : 'M'),
-    sugar: options.sugar !== undefined ? options.sugar : 100,
-    ice: product.hotOnly ? 0 : (options.ice !== undefined ? options.ice : 100),
-    note: (options.note || '').trim().slice(0, 120),
-    qty: options.qty || 1
-  };
+  const note = (options.note || '').trim().slice(0, 120);
+  const qty = options.qty || 1;
+  const item = isBean(product)
+    ? {
+      id: options.id,
+      size: product.prices[options.size] ? options.size : '250g',
+      grind: GRINDS.includes(options.grind) ? options.grind : 'phin',
+      note,
+      qty
+    }
+    : {
+      id: options.id,
+      size: options.size || (product.prices.STD ? 'STD' : 'M'),
+      sugar: options.sugar !== undefined ? options.sugar : 100,
+      ice: product.hotOnly ? 0 : (options.ice !== undefined ? options.ice : 100),
+      note,
+      qty
+    };
   item.key = cartKey(item);
   const existing = state.cart.find((entry) => entry.key === item.key);
   if (existing) {
@@ -1441,6 +1570,7 @@ function addToCart(options, notify = true) {
 
 function optionLabel(item) {
   const product = findProduct(item.id);
+  if (isBean(product)) return `${item.size} · ${t(`grind_${item.grind}`)}`;
   const size = item.size === 'STD' ? t('sizeStd') : `Size ${item.size}`;
   const ice = product && product.hotOnly ? t('hot') : `${t('ice')} ${item.ice}%`;
   return `${size} · ${t('sugar')} ${item.sugar}% · ${ice}`;
@@ -1790,7 +1920,6 @@ function renderMenu() {
   });
 
   $('#menuEmpty').classList.toggle('is-visible', shown === 0);
-  $('#menuMeta').innerHTML = t('showing', shown, PRODUCTS.length);
 }
 
 function renderMoodResult() {

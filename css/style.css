@@ -689,6 +689,63 @@ em {
   margin-bottom: 0;
 }
 
+/* Banner ảnh cho các trang con (Về nhóm, Khám phá, Thực đơn) */
+.page-hero--photo {
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(320px, 52vh, 480px);
+  color: var(--color-bg);
+  background-color: var(--color-primary);
+  background-image: var(--page-hero-img), url("../assets/images/fallback.svg");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 0;
+}
+
+.page-hero--photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(28, 16, 10, 0.86) 0%, rgba(28, 16, 10, 0.55) 60%, rgba(28, 16, 10, 0.3) 100%),
+    linear-gradient(0deg, rgba(28, 16, 10, 0.55), transparent 55%);
+}
+
+.page-hero--photo::after {
+  display: none;
+}
+
+.page-hero--photo > .container {
+  position: relative;
+  width: 100%;
+}
+
+.page-hero--photo h1 {
+  color: var(--color-bg);
+}
+
+.page-hero--photo .eyebrow {
+  color: var(--color-accent);
+}
+
+.page-hero--photo .lead,
+.page-hero--photo .breadcrumb li {
+  color: rgba(247, 243, 235, 0.82);
+}
+
+.page-hero--photo .breadcrumb a {
+  color: var(--color-bg);
+  text-decoration-color: rgba(247, 243, 235, 0.4);
+}
+
+.page-hero--photo .breadcrumb [aria-current="page"] {
+  color: var(--color-accent);
+}
+
+.page-hero--about { --page-hero-img: url("../assets/images/banner/ve-nhom.jpg"); }
+.page-hero--detail { --page-hero-img: url("../assets/images/banner/kham-pha.jpg"); }
+.page-hero--menu { --page-hero-img: url("../assets/images/banner/thuc-don.jpg"); }
+
 .breadcrumb {
   margin-bottom: var(--space-4);
   font-size: 0.85rem;
@@ -2186,6 +2243,19 @@ em {
   justify-content: flex-start;
 }
 
+/* Khối "Hôm nay bạn cần gì?" trên trang Thực đơn dùng thiết kế nền tối */
+.mood-teaser--menu .mood-result {
+  text-align: left;
+  background: rgba(247, 243, 235, 0.07);
+  border: 1px solid rgba(247, 243, 235, 0.14);
+}
+
+.mood-teaser .pill.is-active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
 .mood-result {
   display: none;
   margin-top: var(--space-5);
@@ -2830,6 +2900,41 @@ em {
 .pd__bean {
   font-size: 0.88rem;
   color: var(--color-text-muted);
+}
+
+.pd__intro {
+  margin: var(--space-3) 0 var(--space-2);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-primary);
+}
+
+/* "Cách thưởng thức" đặt cùng cột với hình */
+.pd__howto {
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-card);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.pd__howto h3 {
+  margin-bottom: var(--space-2);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent-dark);
+}
+
+.pd__howto p {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--color-text-muted);
+}
+
+.pd__share {
+  grid-column: 1 / -1;
+  justify-self: center;
 }
 
 .pd__section {
@@ -3757,7 +3862,41 @@ em {
     height: 90vh;
   }
 
+  .pd__howto {
+    position: absolute;
+    left: var(--space-4);
+    right: var(--space-4);
+    bottom: var(--space-4);
+    border: 0;
+    border-radius: var(--radius);
+    background: rgba(28, 16, 10, 0.78);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+  }
+
+  .pd__howto h3 {
+    color: var(--color-accent);
+  }
+
+  .pd__howto p {
+    color: rgba(247, 243, 235, 0.9);
+  }
+
   .checkout__grid {
     grid-template-columns: 1.3fr 1fr;
+  }
+}
+
+/* Nhóm Hạt cà phê có 4 sản phẩm: xếp đủ 4 cột trên màn hình rộng để không lẻ 1 thẻ */
+@media (min-width: 1200px) {
+  .product-grid[data-cat="4"] {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .product-grid[data-cat="4"] {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
