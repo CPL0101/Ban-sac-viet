@@ -431,6 +431,8 @@ const UI = {
     details: 'Chi tiết',
     quickAdd: 'Thêm nhanh',
     addToCart: 'Thêm vào giỏ hàng',
+    nextGroup: 'Xem tiếp',
+    swipeHint: 'Vuốt ngang để xem thêm',
     buyNow: 'Mua ngay',
     added: 'Đã thêm vào giỏ',
     size: 'Kích cỡ',
@@ -512,6 +514,8 @@ const UI = {
     details: 'Details',
     quickAdd: 'Quick add',
     addToCart: 'Add to cart',
+    nextGroup: 'Next up',
+    swipeHint: 'Swipe to see more',
     buyNow: 'Buy now',
     added: 'Added to cart',
     size: 'Size',
@@ -1875,6 +1879,69 @@ function renderMenu() {
   });
 
   $('#menuEmpty').classList.toggle('is-visible', shown === 0);
+  applyMenuTabs();
+}
+
+/* Trên điện thoại: mỗi lần chỉ hiện một nhóm món (dạng tab) để không phải lướt quá dài.
+   Khi đang tìm kiếm hoặc chọn tâm trạng thì hiện tất cả kết quả. */
+const mobileMQ = window.matchMedia('(max-width: 767px)');
+
+function isMenuTabbed() {
+  return mobileMQ.matches && !state.menu.query && !state.menu.mood;
+}
+
+function menuChips() {
+  return $$('#catNav .chip');
+}
+
+function currentChipIndex(chips) {
+  return Math.max(0, chips.findIndex((c) => c.getAttribute('href') === `#group-${state.menu.tab}`));
+}
+
+function applyMenuTabs() {
+  const groups = $('#menuGroups');
+  const nav = $('#catNav');
+  if (!groups || !nav) return;
+  const chips = menuChips();
+  if (!state.menu.tab) state.menu.tab = chips[0].getAttribute('href').replace('#group-', '');
+  const tabbed = isMenuTabbed();
+  groups.classList.toggle('is-tabbed', tabbed);
+  chips.forEach((chip) => {
+    const active = tabbed && chip.getAttribute('href') === `#group-${state.menu.tab}`;
+    chip.classList.toggle('is-active', active);
+    if (active) chip.setAttribute('aria-current', 'true');
+    else chip.removeAttribute('aria-current');
+  });
+  $$('.menu-group', groups).forEach((group) => {
+    group.classList.toggle('is-current', group.dataset.group === String(state.menu.tab));
+  });
+
+  let next = $('#menuNext');
+  if (!next) {
+    next = document.createElement('button');
+    next.type = 'button';
+    next.id = 'menuNext';
+    next.className = 'menu-next';
+    next.addEventListener('click', () => {
+      const list = menuChips();
+      selectMenuTab(list[(currentChipIndex(list) + 1) % list.length]);
+    });
+    groups.after(next);
+  }
+  const nextChip = chips[(currentChipIndex(chips) + 1) % chips.length];
+  next.hidden = !tabbed;
+  next.innerHTML = `<span>${t('nextGroup')}</span><strong>${nextChip.querySelector('span').textContent}</strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
+}
+
+function selectMenuTab(chip) {
+  state.menu.tab = chip.getAttribute('href').replace('#group-', '');
+  applyMenuTabs();
+  const nav = $('#catNav');
+  const header = $('.site-header');
+  const headerH = header ? header.offsetHeight : 0;
+  const groupsTop = $('#menuGroups').getBoundingClientRect().top + window.scrollY - headerH - nav.offsetHeight - 8;
+  if (window.scrollY > groupsTop) window.scrollTo({ top: groupsTop, behavior: 'smooth' });
+  nav.scrollTo({ left: chip.offsetLeft - (nav.clientWidth - chip.offsetWidth) / 2, behavior: 'smooth' });
 }
 
 function renderMoodResult() {
@@ -1960,6 +2027,19 @@ function initMenuPage() {
     renderMenu();
   });
 
+  /* Thanh nhóm món: hiện số món của mỗi nhóm; trên điện thoại hoạt động như tab */
+  menuChips().forEach((chip) => {
+    const cat = Number(chip.getAttribute('href').replace('#group-', ''));
+    const count = PRODUCTS.filter((p) => p.cat === cat).length;
+    chip.insertAdjacentHTML('beforeend', `<span class="chip__count" aria-hidden="true">${count}</span>`);
+    chip.addEventListener('click', (event) => {
+      if (!isMenuTabbed()) return;
+      event.preventDefault();
+      selectMenuTab(chip);
+    });
+  });
+  mobileMQ.addEventListener('change', applyMenuTabs);
+
   renderMenu();
   renderMoodResult();
 
@@ -1975,6 +2055,32 @@ function initMenuPage() {
 }
 
 /* ===== 12. TRANG KHÁM PHÁ ===== */
+/* Trên điện thoại các hàng thẻ chuyển thành dải vuốt ngang, kèm chấm vị trí bên dưới */
+function initSwipeRows() {
+  $$('.m-swipe').forEach((row) => {
+    const items = Array.from(row.children);
+    if (items.length < 2) return;
+    const dots = document.createElement('div');
+    dots.className = 'm-dots';
+    dots.setAttribute('role', 'group');
+    dots.setAttribute('aria-label', t('swipeHint'));
+    dots.innerHTML = items.map((_, i) => `<button type="button" aria-label="${i + 1} / ${items.length}"></button>`).join('');
+    row.after(dots);
+    const buttons = $$('button', dots);
+    const update = () => {
+      const step = (items[1].offsetLeft - items[0].offsetLeft) || 1;
+      const max = row.scrollWidth - row.clientWidth;
+      const idx = row.scrollLeft >= max - 4 ? items.length - 1 : Math.round(row.scrollLeft / step);
+      buttons.forEach((b, i) => b.classList.toggle('is-active', i === idx));
+    };
+    buttons.forEach((b, i) => b.addEventListener('click', () => {
+      row.scrollTo({ left: items[i].offsetLeft - items[0].offsetLeft, behavior: 'smooth' });
+    }));
+    row.addEventListener('scroll', update, { passive: true });
+    update();
+  });
+}
+
 function initDetailPage() {
   const links = $$('.subnav__link');
   if (links.length && 'IntersectionObserver' in window) {
@@ -2022,6 +2128,8 @@ function initDetailPage() {
       processToggle.setAttribute('aria-expanded', String(open));
     });
   }
+
+  initSwipeRows();
 
   /* Hiệu ứng sóng nhạc khi phát audio */
   const audio = $('#ambienceAudio');
