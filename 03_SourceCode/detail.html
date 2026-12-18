@@ -67,7 +67,7 @@
         </nav>
         <p class="eyebrow" data-i18n="detail.hero.eyebrow">Câu chuyện • Giống hạt • Cẩm nang</p>
         <h1 data-i18n="detail.hero.title">Khám Phá Hạt Cà Phê Việt: Từ Nương Đất Đỏ Đến Giọt Phin</h1>
-        <p class="lead" data-i18n="detail.hero.text">Đọc chậm như thưởng một ly phin: theo chân hạt cà phê qua 5 chặng, giải mã từng giống hạt và mức rang, rồi tự tay pha một ly đúng điệu.</p>
+        <p class="lead" data-i18n="detail.hero.text">Đọc chậm như thưởng một ly phin: theo chân hạt cà phê qua 4 công đoạn, ghé thăm những vùng trồng, giải mã từng giống hạt và tự tay pha một ly đúng điệu.</p>
       </div>
     </section>
 
@@ -75,90 +75,120 @@
     <nav class="subnav" aria-label="Mục lục trang Khám phá">
       <div class="container">
         <ul class="subnav__list">
-          <li><a class="subnav__link is-active" href="#journey"><span>01</span><b data-i18n="detail.tab1">Hành trình 5 chặng</b></a></li>
-          <li><a class="subnav__link" href="#beans"><span>02</span><b data-i18n="detail.tab2">Giống hạt &amp; Mức rang</b></a></li>
-          <li><a class="subnav__link" href="#brewing"><span>03</span><b data-i18n="detail.tab3">Cẩm nang pha chế</b></a></li>
+          <li><a class="subnav__link is-active" href="#journey"><span>01</span><b data-i18n="detail.tab1">Quy trình</b></a></li>
+          <li><a class="subnav__link" href="#regions"><span>02</span><b data-i18n="detail.tabRegions">Vùng trồng</b></a></li>
+          <li><a class="subnav__link" href="#beans"><span>03</span><b data-i18n="detail.tab2">Giống hạt &amp; Mức rang</b></a></li>
+          <li><a class="subnav__link" href="#brewing"><span>04</span><b data-i18n="detail.tab3">Cẩm nang pha chế</b></a></li>
         </ul>
       </div>
     </nav>
 
-    <!-- ===== PHÂN KHU 1: HÀNH TRÌNH 5 CHẶNG ===== -->
+    <!-- ===== 01. QUY TRÌNH (4 công đoạn — rê chuột / chạm để xem nội dung) ===== -->
     <section class="section" id="journey" aria-labelledby="journey-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="detail.journey.eyebrow">Phân khu 01</p>
-          <h2 id="journey-title" data-i18n="detail.journey.title">Hành trình 5 chặng của hạt cà phê</h2>
-          <p class="prose muted" data-i18n="detail.journey.text">Mỗi ly cà phê tại Bản Sắc Việt là kết quả của nhiều tháng chăm chút — bắt đầu từ thổ nhưỡng, đi qua bàn tay người nông dân và kết thúc bằng nhịp phin chậm rãi.</p>
+          <p class="eyebrow" data-i18n="detail.journey.eyebrow">01</p>
+          <h2 id="journey-title" data-i18n="detail.journey.title">Quy trình</h2>
         </div>
 
-        <ol class="timeline">
-          <li class="timeline__item reveal">
-            <div class="timeline__media"><img src="assets/images/story/chang-1.jpg" alt="Đồi cà phê trên đất đỏ bazan Tây Nguyên" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'"></div>
-            <div class="timeline__body">
-              <span class="timeline__step" data-i18n="detail.s1.step">Chặng 01</span>
-              <h3 data-i18n="detail.s1.title">Thổ nhưỡng Bazan &amp; Nắng gió Đại ngàn</h3>
-              <div class="fact-row">
-                <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg>Đắk Lắk · Gia Lai 700m</span>
-                <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg>Cầu Đất 1.600m</span>
+        <ol class="process" id="processList">
+          <li class="process__item reveal" tabindex="0">
+            <figure class="process__media mb-0">
+              <img src="assets/images/story/chang-2.jpg" alt="Bàn tay hái những trái cà phê chín đỏ" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
+              <span class="process__num" aria-hidden="true">1</span>
+              <div class="process__reveal">
+                <p class="mb-0" data-i18n="detail.p1.text">Cây cà phê lớn lên trên đất đỏ bazan và cao nguyên sương mù. Người nông dân lựa từng trái, <strong>chỉ hái trái chín trên 95%</strong> để giữ lượng đường tự nhiên cao nhất.</p>
               </div>
-              <p class="prose" data-i18n="detail.s1.text">Đất đỏ bazan giàu khoáng chất, nắng gió cao nguyên và mùa khô rõ rệt giúp <strong>Fine Robusta</strong> tại Đắk Lắk, Gia Lai (khoảng 700m) cho hạt chắc, đậm vị. Trong khi đó, sương mù và khí hậu mát lạnh của <strong>Cầu Đất (1.600m)</strong> nuôi dưỡng Arabica chín chậm, giàu axit trái cây.</p>
-              <a class="context-link" href="menu.html?item=den-phin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.6.8.6 1.7 0 2.5M12 2.5c-.6.8.6 1.7 0 2.5"/></svg><span data-i18n="detail.s1.link">Nếm thử: Cà phê Đen Phin Đắk Lắk</span></a>
-            </div>
+            </figure>
+            <h3 class="process__title" data-i18n="detail.p1.title">Nuôi trồng và thu hoạch</h3>
           </li>
-          <li class="timeline__item reveal">
-            <div class="timeline__media"><img src="assets/images/story/chang-2.jpg" alt="Bàn tay hái những trái cà phê chín đỏ" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'"></div>
-            <div class="timeline__body">
-              <span class="timeline__step" data-i18n="detail.s2.step">Chặng 02</span>
-              <h3 data-i18n="detail.s2.title">Hái chín 100% bằng tay</h3>
-              <div class="fact-row"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5v-6a1.5 1.5 0 0 1 3 0V11M14 6.5a1.5 1.5 0 0 1 3 0V12"/><path d="M17 9.5a1.5 1.5 0 0 1 3 0V15a7 7 0 0 1-7 7h-1.5a7 7 0 0 1-5.6-2.8L3 15.5a1.6 1.6 0 0 1 2.4-2L8 15"/></svg><span data-i18n="detail.s2.chip">Độ chín &gt;95%</span></span></div>
-              <p class="prose" data-i18n="detail.s2.text">Thay vì tuốt cả cành, người nông dân lựa từng trái và <strong>chỉ hái trái đạt độ chín trên 95%</strong> — màu đỏ thẫm như hạt lựu. Trái chín đều cho lượng đường tự nhiên cao, là nền tảng của hậu vị ngọt sâu mà máy móc không thể thay thế.</p>
-            </div>
+          <li class="process__item reveal" tabindex="0">
+            <figure class="process__media mb-0">
+              <img src="assets/images/story/chang-3.jpg" alt="Hạt cà phê phơi trên giàn cao" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
+              <span class="process__num" aria-hidden="true">2</span>
+              <div class="process__reveal">
+                <p class="mb-0" data-i18n="detail.p2.text">Trái cà phê được phơi trên <strong>giàn cao, thoáng khí trong 15–20 ngày</strong>. Lớp vỏ và nhớt ngọt được xử lý cẩn thận để đường và hương trái cây thấm vào nhân.</p>
+              </div>
+            </figure>
+            <h3 class="process__title" data-i18n="detail.p2.title">Sơ chế</h3>
           </li>
-          <li class="timeline__item reveal">
-            <div class="timeline__media"><img src="assets/images/story/chang-3.jpg" alt="Hạt cà phê phơi trên giàn cao" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'"></div>
-            <div class="timeline__body">
-              <span class="timeline__step" data-i18n="detail.s3.step">Chặng 03</span>
-              <h3 data-i18n="detail.s3.title">Phơi giàn tự nhiên &amp; Chế biến Mật ong</h3>
-              <div class="fact-row"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Honey &amp; Natural</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg><span data-i18n="detail.s3.chip">15–20 ngày</span></span></div>
-              <p class="prose" data-i18n="detail.s3.text">Trái cà phê được phơi trên <strong>giàn cao, thoáng khí trong 15–20 ngày</strong>. Với phương pháp <strong>Honey</strong>, lớp nhớt ngọt được giữ lại quanh hạt; với <strong>Natural</strong>, cả trái được phơi nguyên — đường và hương trái cây thấm ngược vào nhân.</p>
-              <a class="context-link" href="menu.html?item=muoi-hue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.6.8.6 1.7 0 2.5M12 2.5c-.6.8.6 1.7 0 2.5"/></svg><span data-i18n="detail.s3.link">Nếm thử: Cà phê Muối Huế (Natural Gia Lai)</span></a>
-            </div>
+          <li class="process__item reveal" tabindex="0">
+            <figure class="process__media mb-0">
+              <img src="assets/images/story/chang-4.jpg" alt="Hạt cà phê vừa rang xong" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
+              <span class="process__num" aria-hidden="true">3</span>
+              <div class="process__reveal">
+                <p class="mb-0" data-i18n="detail.p3.text">Rang ở mức <strong>Medium &amp; Medium-Dark</strong>, không tẩm bơ hay hương liệu. Đường tự nhiên được caramel hóa, giữ hậu vị ngọt thanh và nốt cacao đặc trưng.</p>
+              </div>
+            </figure>
+            <h3 class="process__title" data-i18n="detail.p3.title">Rang xay</h3>
           </li>
-          <li class="timeline__item reveal">
-            <div class="timeline__media"><img src="assets/images/story/chang-4.jpg" alt="Hạt cà phê vừa rang xong" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'"></div>
-            <div class="timeline__body">
-              <span class="timeline__step" data-i18n="detail.s4.step">Chặng 04</span>
-              <h3 data-i18n="detail.s4.title">Đánh thức tầng hương bằng lửa vừa</h3>
-              <div class="fact-row"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-2.8 7-6.8 0-4.2-3.4-6.4-4.3-10.2-2.2 1.6-3 3.9-3 5.6-1.2-.8-1.9-2.1-2-3.4C7.6 9 5 11.6 5 15.2 5 19.2 8 22 12 22z"/></svg>Medium · Medium-Dark</span></div>
-              <p class="prose" data-i18n="detail.s4.text">Chúng tôi nói không với rang cháy, tẩm bơ hay hương liệu. Hạt được rang ở mức <strong>Medium &amp; Medium-Dark</strong>, đủ để caramel hóa đường tự nhiên, giữ <strong>hậu vị ngọt thanh</strong> và các nốt cacao, hạt rang đặc trưng.</p>
-            </div>
-          </li>
-          <li class="timeline__item reveal">
-            <div class="timeline__media"><img src="assets/images/story/chang-5.jpg" alt="Phin nhôm nhỏ giọt trên ly cà phê" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'"></div>
-            <div class="timeline__body">
-              <span class="timeline__step" data-i18n="detail.s5.step">Chặng 05</span>
-              <h3 data-i18n="detail.s5.title">Nhịp Phin chậm rãi &amp; Sáng tạo bản địa</h3>
-              <div class="fact-row"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg><span data-i18n="detail.s5.chip">Muối biển · Trứng · Cốt dừa</span></span></div>
-              <p class="prose" data-i18n="detail.s5.text">Chiếc <strong>phin nhôm</strong> giản dị là linh hồn của cà phê Việt — từng giọt rơi chậm cho ly cà phê đậm đặc. Từ nền tảng ấy, người Việt sáng tạo nên những biến tấu độc đáo với <strong>muối biển</strong>, <strong>trứng gà</strong> và <strong>cốt dừa</strong>.</p>
-              <a class="context-link" href="menu.html?item=trung-ha-noi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.6.8.6 1.7 0 2.5M12 2.5c-.6.8.6 1.7 0 2.5"/></svg><span data-i18n="detail.s5.link">Nếm thử: Cà phê Trứng Hà Nội</span></a>
-            </div>
+          <li class="process__item reveal" tabindex="0">
+            <figure class="process__media mb-0">
+              <img src="assets/images/story/chang-5.jpg" alt="Phin nhôm nhỏ giọt trên ly cà phê" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
+              <span class="process__num" aria-hidden="true">4</span>
+              <div class="process__reveal">
+                <p class="mb-0" data-i18n="detail.p4.text">Chiếc <strong>phin nhôm</strong> nhỏ từng giọt chậm rãi cho ly cà phê đậm đặc, rồi được biến tấu cùng sữa đặc, muối biển, trứng gà hay cốt dừa.</p>
+              </div>
+            </figure>
+            <h3 class="process__title" data-i18n="detail.p4.title">Thưởng thức</h3>
           </li>
         </ol>
+        <div class="process__more">
+          <button class="link-arrow" type="button" id="processToggle" aria-controls="processList" aria-expanded="false"><span class="process__label-more" data-i18n="detail.process.more">Tìm hiểu thêm</span><span class="process__label-less" data-i18n="detail.process.less">Thu gọn</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
       </div>
     </section>
 
-    <!-- ===== PHÂN KHU 2: GIỐNG HẠT & MỨC RANG ===== -->
-    <section class="section section--alt" id="beans" aria-labelledby="beans-title">
+    <!-- ===== 02. VÙNG TRỒNG ===== -->
+    <section class="section section--alt" id="regions" aria-labelledby="regions-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="detail.beans.eyebrow">Phân khu 02</p>
+          <p class="eyebrow" data-i18n="detail.regions.eyebrow">02</p>
+          <h2 id="regions-title" data-i18n="detail.regions.title">Vùng trồng</h2>
+          <p class="prose muted" data-i18n="detail.regions.text">Ba vùng đất, ba khí hậu khác nhau tạo nên tính cách riêng cho từng hạt cà phê của Bản Sắc Việt.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="region-card reveal">
+            <img src="assets/images/regions/dak-lak.jpg" alt="Không gian làng cà phê ở Buôn Ma Thuột, Đắk Lắk" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
+            <div class="region-card__body">
+              <h3 data-i18n="detail.region1.name">Đắk Lắk</h3>
+              <div class="fact-row"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span>400–800m</span></span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="detail.region1.bean">Fine Robusta, Culi</span></span></div>
+              <p class="mb-0" data-i18n="detail.region1.text">Thủ phủ cà phê Việt Nam với đất đỏ bazan màu mỡ và mùa khô rõ rệt, cho hạt Robusta chắc, đậm và hậu ngọt sâu.</p>
+            </div>
+          </article>
+          <article class="region-card reveal">
+            <img src="assets/images/regions/gia-lai.jpg" alt="Cây cà phê trĩu quả ở Tây Nguyên" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
+            <div class="region-card__body">
+              <h3 data-i18n="detail.region2.name">Gia Lai</h3>
+              <div class="fact-row"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span>600–800m</span></span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="detail.region2.bean">Fine Robusta</span></span></div>
+              <p class="mb-0" data-i18n="detail.region2.text">Cao nguyên lộng gió với biên độ nhiệt ngày đêm lớn, giúp trái cà phê chín chậm và tích lũy nhiều đường tự nhiên.</p>
+            </div>
+          </article>
+          <article class="region-card reveal">
+            <img src="assets/images/regions/cau-dat.jpg" alt="Hoa cà phê nở trắng trên cành" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
+            <div class="region-card__body">
+              <h3 data-i18n="detail.region3.name">Cầu Đất, Lâm Đồng</h3>
+              <div class="fact-row"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg><span>1.500m+</span></span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="detail.region3.bean">Arabica</span></span></div>
+              <p class="mb-0" data-i18n="detail.region3.text">Sương mù quanh năm và khí hậu mát lạnh nuôi dưỡng Arabica chín chậm, thơm hương trái cây và vị chua thanh.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03. GIỐNG HẠT & MỨC RANG ===== -->
+    <section class="section" id="beans" aria-labelledby="beans-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="detail.beans.eyebrow">03</p>
           <h2 id="beans-title" data-i18n="detail.beans.title">Giải mã Giống hạt &amp; Mức rang</h2>
           <p class="prose muted" data-i18n="detail.beans.text">Ba giống hạt chủ lực, ba tính cách khác biệt. Thanh chỉ số giúp bạn hình dung nhanh vị đắng, độ chua và độ dày vị (body) của từng loại.</p>
         </div>
 
         <div class="grid-3">
           <article class="bean-card reveal" id="bean-robusta">
-            <div class="bean-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="6.5" ry="9" transform="rotate(35 12 12)"/><path d="M8.5 17.5c1.5-3 5.5-8 7-11"/></svg></div>
+            <img class="bean-card__img" src="assets/images/beans/robusta.jpg" alt="Nhân cà phê Robusta" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
             <h3>Fine Robusta Việt Nam</h3>
             <p class="bean-card__origin" data-i18n="detail.bean1.origin">Đắk Lắk, Gia Lai — đất đỏ bazan</p>
             <div class="bean-card__caffeine"><span>Caffeine</span><strong>2.2–2.7%</strong></div>
@@ -168,7 +198,7 @@
             <a class="context-link" href="menu.html?item=den-phin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.6.8.6 1.7 0 2.5M12 2.5c-.6.8.6 1.7 0 2.5"/></svg><span data-i18n="product.den-phin">Cà phê Đen Phin Đắk Lắk</span></a>
           </article>
           <article class="bean-card reveal" id="bean-arabica">
-            <div class="bean-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19l7-7"/></svg></div>
+            <img class="bean-card__img" src="assets/images/beans/arabica.jpg" alt="Trái cà phê Arabica trên cành" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
             <h3>Arabica Cầu Đất</h3>
             <p class="bean-card__origin" data-i18n="detail.bean2.origin">Lâm Đồng — cao nguyên 1.600m</p>
             <div class="bean-card__caffeine"><span>Caffeine</span><strong>1.2–1.5%</strong></div>
@@ -178,7 +208,7 @@
             <a class="context-link" href="menu.html?item=americano"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.6.8.6 1.7 0 2.5M12 2.5c-.6.8.6 1.7 0 2.5"/></svg><span data-i18n="product.americano">Americano Cầu Đất</span></a>
           </article>
           <article class="bean-card reveal" id="bean-culi">
-            <div class="bean-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></div>
+            <img class="bean-card__img" src="assets/images/beans/culi.jpg" alt="Hạt cà phê Culi đã rang" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
             <h3>Culi Robusta</h3>
             <p class="bean-card__origin" data-i18n="detail.bean3.origin">Buôn Ma Thuột — hạt tròn đơn nhân</p>
             <div class="bean-card__caffeine"><span>Caffeine</span><strong>2.5–2.8%</strong></div>
@@ -210,56 +240,14 @@
         <div class="roast-gradient" aria-hidden="true"></div>
         <div class="roast-gradient-labels" aria-hidden="true"><span>Light</span><span>Medium</span><span>Medium-Dark</span></div>
 
-        <!-- Bảng gợi ý chọn nhanh -->
-        <div class="matcher reveal">
-          <h3 data-i18n="detail.matcher.title">Quick Matcher — Bảng gợi ý chọn nhanh</h3>
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th scope="col" data-i18n="detail.matcher.th1">Nếu bạn thích…</th>
-                  <th scope="col" data-i18n="detail.matcher.th2">Giống hạt</th>
-                  <th scope="col" data-i18n="detail.matcher.th3">Mức rang</th>
-                  <th scope="col" data-i18n="detail.matcher.th4">Món nên thử</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td data-i18n="detail.matcher.r1">Đậm đặc, đắng mạnh, tỉnh táo tức thì</td>
-                  <td>Fine Robusta / Culi</td>
-                  <td>Medium-Dark</td>
-                  <td><a class="link-arrow" href="menu.html?item=den-phin" data-i18n="product.den-phin">Cà phê Đen Phin Đắk Lắk</a></td>
-                </tr>
-                <tr>
-                  <td data-i18n="detail.matcher.r2">Chua thanh, hương trái cây, nhẹ nhàng</td>
-                  <td>Arabica Cầu Đất</td>
-                  <td>Light</td>
-                  <td><a class="link-arrow" href="menu.html?item=americano" data-i18n="product.americano">Americano Cầu Đất</a></td>
-                </tr>
-                <tr>
-                  <td data-i18n="detail.matcher.r3">Béo ngọt, dễ uống, mới làm quen</td>
-                  <td>Fine Robusta</td>
-                  <td>Medium</td>
-                  <td><a class="link-arrow" href="menu.html?item=bac-xiu" data-i18n="product.bac-xiu">Bạc Xỉu Ba Tầng</a></td>
-                </tr>
-                <tr>
-                  <td data-i18n="detail.matcher.r4">Cân bằng, dịu êm khi làm việc</td>
-                  <td>Arabica + Robusta</td>
-                  <td>Medium</td>
-                  <td><a class="link-arrow" href="menu.html?item=latte" data-i18n="product.latte">Latte Hạt Việt Rang Vừa</a></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
       </div>
     </section>
 
-    <!-- ===== PHÂN KHU 3: CẨM NANG PHA CHẾ ===== -->
-    <section class="section" id="brewing" aria-labelledby="brewing-title">
+    <!-- ===== 04. CẨM NANG PHA CHẾ ===== -->
+    <section class="section section--alt" id="brewing" aria-labelledby="brewing-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="detail.brew.eyebrow">Phân khu 03</p>
+          <p class="eyebrow" data-i18n="detail.brew.eyebrow">04</p>
           <h2 id="brewing-title" data-i18n="detail.brew.title">Cẩm nang Pha chế &amp; Nghệ thuật Thưởng thức</h2>
           <p class="prose muted" data-i18n="detail.brew.text">Xem video, bật âm thanh không gian quán và tự tay pha một ly phin nhôm chuẩn vị chỉ với 4 bước.</p>
         </div>
@@ -327,95 +315,12 @@
             <p data-i18n="detail.step4.text">Rót vào ly đầy đá viên lớn (đá già) để lạnh nhanh mà không bị loãng. Thưởng thức ngay!</p>
           </li>
         </ol>
-      </div>
-    </section>
-
-    <!-- Thưởng thức đúng điệu -->
-    <section class="section section--alt" aria-labelledby="enjoy-title">
-      <div class="container">
-        <div class="section-head section-head--center reveal">
-          <p class="eyebrow" data-i18n="detail.enjoy.eyebrow">Thưởng thức đúng điệu</p>
-          <h2 id="enjoy-title" data-i18n="detail.enjoy.title">Mỗi ly một nghi thức riêng</h2>
-        </div>
-        <div class="grid-3">
-          <article class="enjoy-card reveal">
-            <img src="assets/images/menu/mon-5.jpg" alt="Cà phê Trứng Hà Nội" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
-            <div class="enjoy-card__body">
-              <h3 data-i18n="product.trung-ha-noi">Cà phê Trứng Hà Nội</h3>
-              <ol>
-                <li data-i18n="detail.enjoy1.a">Giữ tách trong bát nước nóng để kem trứng luôn ấm.</li>
-                <li data-i18n="detail.enjoy1.b">Dùng thìa nhỏ thưởng thức lớp kem trứng bông xốp trước.</li>
-                <li data-i18n="detail.enjoy1.c">Khuấy phần còn lại để uống cùng cốt cà phê đậm.</li>
-              </ol>
-              <a class="context-link" href="menu.html?item=trung-ha-noi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L20.5 8H6.2"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span data-i18n="common.orderNow">Đặt món này</span></a>
-            </div>
-          </article>
-          <article class="enjoy-card reveal">
-            <img src="assets/images/menu/mon-4.jpg" alt="Cà phê Muối Huế" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
-            <div class="enjoy-card__body">
-              <h3 data-i18n="product.muoi-hue">Cà phê Muối Huế</h3>
-              <ol>
-                <li data-i18n="detail.enjoy2.a">Đừng khuấy ngay — nhấp ngụm đầu qua lớp kem muối.</li>
-                <li data-i18n="detail.enjoy2.b">Cảm nhận vị mặn khẽ làm nổi bật vị ngọt và giảm đắng.</li>
-                <li data-i18n="detail.enjoy2.c">Khuấy nhẹ để cân bằng mặn – ngọt – đắng ở những ngụm sau.</li>
-              </ol>
-              <a class="context-link" href="menu.html?item=muoi-hue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L20.5 8H6.2"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span data-i18n="common.orderNow">Đặt món này</span></a>
-            </div>
-          </article>
-          <article class="enjoy-card reveal">
-            <img src="assets/images/menu/mon-1.jpg" alt="Cà phê Đen Phin Đắk Lắk" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
-            <div class="enjoy-card__body">
-              <h3 data-i18n="detail.enjoy3.title">Cà phê Đen Phin Nguyên Bản</h3>
-              <ol>
-                <li data-i18n="detail.enjoy3.a">Ngắm từng giọt rơi — đó là một phần của trải nghiệm.</li>
-                <li data-i18n="detail.enjoy3.b">Nhấp một ngụm nguyên bản khi chưa thêm đá để cảm nhận độ đậm.</li>
-                <li data-i18n="detail.enjoy3.c">Thêm đá, khuấy nhẹ và chú ý hậu vị ngọt đọng lại nơi cuống họng.</li>
-              </ol>
-              <a class="context-link" href="menu.html?item=den-phin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L20.5 8H6.2"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span data-i18n="common.orderNow">Đặt món này</span></a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Lịch thưởng thức trong ngày -->
-    <section class="section section--dark" aria-labelledby="ritual-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow eyebrow--light" data-i18n="detail.ritual.eyebrow">Lịch thưởng thức trong ngày</p>
-          <h2 id="ritual-title" data-i18n="detail.ritual.title">Uống đúng lúc, ngon đúng vị</h2>
-        </div>
-        <div class="ritual">
-          <article class="ritual__item reveal">
-            <span class="ritual__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
-            <div>
-              <span class="ritual__time">07:00 – 10:00</span>
-              <h3 data-i18n="detail.ritual1.title">Buổi sáng</h3>
-              <p data-i18n="detail.ritual1.text">Thời điểm cortisol giảm — một ly <a href="menu.html?item=den-phin">Đen Phin</a> hoặc <a href="menu.html?item=sua-da">Sữa Đá</a> giúp bạn khởi động trọn năng lượng.</p>
-            </div>
-          </article>
-          <article class="ritual__item reveal">
-            <span class="ritual__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 18a5 5 0 0 0-10 0"/><path d="M12 9V3M4.2 10.2l1.4 1.4M1 18h2M21 18h2M18.4 11.6l1.4-1.4M23 22H1M8 6l4-3 4 3"/></svg></span>
-            <div>
-              <span class="ritual__time">13:00 – 16:00</span>
-              <h3 data-i18n="detail.ritual2.title">Đầu chiều</h3>
-              <p data-i18n="detail.ritual2.text">Chống cơn buồn ngủ sau bữa trưa với <a href="menu.html?item=latte">Latte</a> cân bằng hoặc <a href="menu.html?item=muoi-hue">Cà phê Muối</a> lạ miệng.</p>
-            </div>
-          </article>
-          <article class="ritual__item reveal">
-            <span class="ritual__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span>
-            <div>
-              <span class="ritual__time" data-i18n="detail.ritual3.time">Sau 16:00</span>
-              <h3 data-i18n="detail.ritual3.title">Cuối chiều</h3>
-              <p data-i18n="detail.ritual3.text">Chọn ly ít caffeine như <a href="menu.html?item=bac-xiu">Bạc Xỉu</a> hoặc <a href="menu.html?item=cold-brew">Cold Brew Mơ Rừng</a> để giữ giấc ngủ ngon.</p>
-            </div>
-          </article>
-        </div>
         <div class="cta-row mt-6">
           <a class="btn btn--primary" href="menu.html"><span data-i18n="detail.cta">Chọn ly của bạn trong Thực đơn</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </section>
+
   </main>
 
   <!-- ===== SUPPLEMENTAL NAVIGATION (Footer) ===== -->
