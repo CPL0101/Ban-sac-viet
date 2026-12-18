@@ -1,3 +1,4 @@
 .DS_Store
 # Hồ sơ trình duyệt dùng khi chụp màn hình, không phải mã nguồn
 03_SourceCode/shots/
+.claude/

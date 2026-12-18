@@ -180,12 +180,20 @@ h4 {
   font-weight: 700;
   line-height: 1.2;
   color: var(--color-primary);
+  /* Chia dòng cân đối, tránh rớt 1 chữ xuống dòng cuối */
+  text-wrap: balance;
 }
 
 h1 { font-size: clamp(2rem, 6vw, 3.6rem); letter-spacing: -0.01em; }
 h2 { font-size: clamp(1.65rem, 4vw, 2.5rem); }
 h3 { font-size: clamp(1.2rem, 2.4vw, 1.45rem); }
 h4 { font-family: var(--font-body); font-size: 1rem; font-weight: 600; }
+
+p,
+li,
+figcaption {
+  text-wrap: pretty;
+}
 
 p {
   margin: 0 0 var(--space-4);
@@ -996,8 +1004,9 @@ em {
   display: block;
   font-family: var(--font-heading);
   font-size: 3.4rem;
+  font-weight: 800;
   line-height: 1;
-  color: var(--color-border);
+  color: var(--color-accent);
   margin-bottom: var(--space-2);
 }
 
@@ -2401,7 +2410,7 @@ em {
   height: 20px;
 }
 
-.info-list span {
+.info-list li > div > span {
   display: block;
   font-size: 0.75rem;
   letter-spacing: 0.12em;
@@ -3045,6 +3054,72 @@ em {
 .voucher-msg.is-ok { color: var(--color-success); }
 .voucher-msg.is-error { color: var(--color-highlight); }
 
+/* Hình thức đặt món: Khách tại bàn / Khách online */
+.order-type {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.order-type__opt {
+  position: relative;
+  cursor: pointer;
+}
+
+.order-type__opt input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.order-type__opt span {
+  display: grid;
+  gap: 2px;
+  height: 100%;
+  padding: var(--space-4);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-card);
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.order-type__opt svg {
+  width: 26px;
+  height: 26px;
+  margin-bottom: var(--space-2);
+  color: var(--color-accent);
+}
+
+.order-type__opt strong {
+  font-size: 0.95rem;
+}
+
+.order-type__opt small {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.order-type__opt input:checked + span {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-bg);
+}
+
+.order-type__opt input:checked + span small {
+  color: rgba(247, 243, 235, 0.72);
+}
+
+.order-type__opt input:focus-visible + span {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Ẩn trường không dùng theo hình thức đặt món */
+.checkout[data-type="table"] [data-for="online"],
+.checkout[data-type="online"] [data-for="table"] {
+  display: none;
+}
+
 .radio-card {
   display: flex;
   align-items: flex-start;
@@ -3370,10 +3445,6 @@ em {
     grid-template-columns: 1.4fr 1fr;
   }
 
-  .footer-grid > :first-child {
-    grid-column: 1 / -1;
-  }
-
   .z-block {
     grid-template-columns: 1fr 1fr;
     gap: var(--space-7);
@@ -3471,6 +3542,11 @@ em {
 
   .modal--sm .modal__dialog {
     max-width: 900px;
+  }
+
+  /* Thẻ "Đặt hàng thành công" gọn hơn khung nhập liệu */
+  .modal--sm.is-done .modal__dialog {
+    max-width: 520px;
   }
 
   .pd__body {
@@ -3591,7 +3667,7 @@ em {
   }
 
   .footer-grid {
-    grid-template-columns: 1.5fr 1fr 1.2fr;
+    grid-template-columns: 1.4fr 1fr;
     gap: var(--space-7);
   }
 

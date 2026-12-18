@@ -37,7 +37,8 @@ const VOUCHERS = { BANSAC10: 0.1 };
 const STORAGE_KEYS = {
   lang: 'bsv_lang',
   cart: 'bsv_cart',
-  note: 'bsv_order_note'
+  note: 'bsv_order_note',
+  orderType: 'bsv_order_type'
 };
 
 /** Định dạng tiền: 35000 -> "35.000đ" */
@@ -78,6 +79,8 @@ const ICON = {
   cart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L20.5 8H6.2"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>',
   share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
   book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M19 19v2H6"/></svg>',
+  cup: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/><path d="M3 22h16"/></svg>',
+  bike: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3"/><circle cx="18.5" cy="17.5" r="3"/><path d="M5.5 17.5L9 9h5l4.5 8.5M14 9l-2.5 8.5h-6"/><path d="M8 6h3"/></svg>',
   info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>'
 };
 
@@ -390,7 +393,9 @@ const UI = {
     payment: 'Thanh toán',
     cod: 'Khi nhận hàng (COD)',
     bank: 'Chuyển khoản',
-    orderSuccess: (name) => `Cảm ơn ${name}! Đơn hàng của bạn đã được ghi nhận, Bản Sắc Việt sẽ gọi xác nhận trong ít phút.`,
+    counter: 'Tại quầy',
+    customer: 'Khách hàng',
+    tableNo: 'Số bàn',
     showing: (shown, total) => `Hiển thị <strong>${shown}</strong> / ${total} món`,
     moodFor: 'Gợi ý dành cho bạn',
     viewAll: 'Xem tất cả',
@@ -406,7 +411,7 @@ const UI = {
     morning: 'Sáng',
     afternoon: 'Chiều',
     evening: 'Tối',
-    sent: 'Đã gửi yêu cầu thành công!'
+    sent: 'Đã gửi góp ý, cảm ơn bạn!'
   },
   en: {
     details: 'Details',
@@ -463,7 +468,9 @@ const UI = {
     payment: 'Payment',
     cod: 'Cash on delivery',
     bank: 'Bank transfer',
-    orderSuccess: (name) => `Thank you, ${name}! Your order has been received and Ban Sac Viet will call to confirm shortly.`,
+    counter: 'At the counter',
+    customer: 'Customer',
+    tableNo: 'Table',
     showing: (shown, total) => `Showing <strong>${shown}</strong> / ${total} drinks`,
     moodFor: 'Picked for you',
     viewAll: 'View all',
@@ -479,7 +486,7 @@ const UI = {
     morning: 'Morning',
     afternoon: 'Afternoon',
     evening: 'Evening',
-    sent: 'Your request has been sent!'
+    sent: 'Feedback sent, thank you!'
   }
 };
 
@@ -490,7 +497,7 @@ const EN = {
   'title.about': 'About the Team & Project | BAN SAC VIET Coffee',
   'title.detail': 'Discover: Bean Journey & Phin Guide | BAN SAC VIET Coffee',
   'title.menu': 'Menu & Ordering | BAN SAC VIET Coffee',
-  'title.contact': 'Contact & Reservations | BAN SAC VIET Coffee',
+  'title.contact': 'Contact & Feedback | BAN SAC VIET Coffee',
 
   /* Dùng chung */
   'common.skip': 'Skip to main content',
@@ -504,12 +511,10 @@ const EN = {
   'nav.contact': 'Contact',
   'footer.aboutTitle': 'About',
   'footer.about': 'A digital space telling the story of Vietnamese coffee culture — from the red basalt soil of the Central Highlands and the misty hills of Cau Dat to the slow phin drip of the city. Final project for Basic Web Design — Group 5.',
-  'footer.links': 'Quick links',
   'footer.visit': 'Visit us',
   'footer.hours': 'Open 07:00 – 22:00, every day of the week',
   'footer.address': '68 Le Thanh Ton, Ben Nghe Ward, District 1, Ho Chi Minh City',
   'footer.copy': '© 2026 BAN SAC VIET Coffee — Basic Web Design project, Group 5 (D24CQPT01-N).',
-  'footer.made': 'Handcrafted with HTML5 · CSS3 · Vanilla JS.',
   'mood.awake': 'Need to wake up',
   'mood.relax': 'Calm &amp; relaxed',
   'mood.sweet': 'Craving something sweet',
@@ -534,7 +539,6 @@ const EN = {
   'home.hero.sub': 'A digital space celebrating the journey of Vietnamese coffee — where Dak Lak Fine Robusta, Cau Dat Arabica, and traditional Phin brewing meet effortless online ordering.',
   'home.hero.cta1': 'Explore the Menu',
   'home.hero.cta2': 'The coffee bean story',
-  'home.hero.stat1': 'Cau Dat highlands',
   'home.hero.stat2': 'Hand-picked ripe cherries',
   'home.hero.stat3': 'Vietnamese drinks',
   'home.brand.eyebrow': 'About our brand',
@@ -542,26 +546,13 @@ const EN = {
   'home.brand.tag1': 'Dak Lak • Gia Lai • Cau Dat',
   'home.brand.tag2': 'Bilingual VI / EN',
   'home.brand.b1.title': 'Awakening the true value of native beans',
-  'home.brand.b1.text': 'Vietnam is more than harsh, mass-market bitter coffee. We select 100% ripe cherries from the red basalt soils of Dak Lak and Gia Lai and the misty Cau Dat plateau (1,600m), hand-roasted to a moderate level to preserve their deep sweet finish and native aromas.',
+  'home.brand.b1.text': 'Vietnam is more than harsh, mass-market bitter coffee. We select 100% ripe cherries from the red basalt soils of Dak Lak and Gia Lai and the misty Cau Dat plateau, hand-roasted to a moderate level to preserve their deep sweet finish and native aromas.',
   'home.brand.b1.link': 'Read the 5-stage journey of the coffee bean',
   'home.brand.b2.title': 'Barrier-free discovery &amp; ordering',
   'home.brand.b2.text': 'Whether you are a young person who loves speed or an international visitor meeting phin culture for the first time, this website works like an interactive lookbook: understand bean origins, learn how to enjoy each drink properly and send an order in a few taps — no account needed.',
   'home.brand.b2.link': 'See the Brewing &amp; Tasting Guide',
-  'home.values.eyebrow': 'Core values',
-  'home.values.title': 'Three promises in every cup',
-  'home.values.v1.title': 'Authentic Vietnamese Beans',
-  'home.values.v1.text': '100% Fine Robusta, Cau Dat Arabica and selected Culi, with transparent origins and roast levels.',
-  'home.values.v2.title': 'Visual Storytelling',
-  'home.values.v2.text': 'Decoding flavours and the phin ritual in clear, bilingual VI/EN visuals — never academic.',
-  'home.values.v3.title': 'Effortless Ordering',
-  'home.values.v3.text': 'Customise size, sweetness and ice, with a local cart (localStorage) that is fast on mobile.',
-  'home.featured.eyebrow': 'Featured drinks',
   'home.featured.title': 'Three flavours that define our identity',
-  'home.featured.text': 'From the pure black phin of the Highlands to Hue’s salty-sweet creation and the egg cream of Hanoi’s Old Quarter.',
   'home.featured.all': 'See all 9 drinks on the Menu',
-  'home.mood.eyebrow': 'Mood-based picks',
-  'home.mood.title': 'How are you feeling today?',
-  'home.mood.text': 'Choose a mood — we will take you to the Menu with the best-matching cups already filtered.',
   'home.team.eyebrow': 'The team',
   'home.team.title': '5 students, one love for Vietnamese coffee',
   'home.team.text': 'BAN SAC VIET Coffee is the final project of Group 5 for Basic Web Design — from user research, information architecture and bilingual content to UI and interactive code, everything is handcrafted.',
@@ -748,38 +739,17 @@ const EN = {
   'menu.empty': 'No matching drinks. Try keywords like “milk”, “salt” or “Arabica”.',
 
   /* Liên hệ */
-  'contact.hero.eyebrow': 'Reservations • Workshops • Partnerships',
-  'contact.hero.title': 'Meet Us Over a Phin',
-  'contact.hero.text': 'Book a table, sign up for a phin brewing workshop, discuss bean partnerships or simply send feedback — we reply within 24 hours.',
-  'contact.form.title': 'Send us a message',
-  'contact.form.text': 'Fields marked <span class="req">*</span> are required.',
-  'contact.f.name': 'Full name',
-  'contact.f.phone': 'Phone number',
-  'contact.f.date': 'Planned visit date',
-  'contact.f.topic': 'Topic',
-  'contact.f.slot': 'Preferred time slot',
+  'contact.hero.eyebrow': 'We are listening',
+  'contact.hero.title': 'Share Your Feedback',
+  'contact.hero.text': 'Did today’s coffee, the café or this website live up to your expectations? Leave us a few lines — the Ban Sac Viet team reads every message carefully.',
+  'contact.form.title': 'Send us your feedback',
   'contact.f.message': 'Message',
-  'contact.f.messagePh': 'Number of guests, special requests or anything you’d like to share…',
-  'contact.f.newsletter': 'Receive the monthly “Vietnamese Coffee Stories” newsletter by email.',
-  'contact.f.submit': 'Send request',
-  'contact.topic.placeholder': '— Choose a topic —',
-  'contact.topic.booking': 'Table reservation',
-  'contact.topic.workshop': 'Phin brewing workshop',
-  'contact.topic.partner': 'Coffee bean partnership',
-  'contact.topic.feedback': 'Feedback',
-  'contact.slot.morning': 'Morning (7–11am)',
-  'contact.slot.afternoon': 'Afternoon (1–5pm)',
-  'contact.slot.evening': 'Evening (6–10pm)',
-  'contact.err.name': 'Please enter your name (at least 2 characters).',
-  'contact.err.email': 'Invalid email format (e.g. you@email.com).',
-  'contact.err.phone': 'Phone number must have 10 digits and start with 0.',
-  'contact.err.date': 'Please choose today or a later date.',
-  'contact.err.topic': 'Please choose a topic.',
-  'contact.err.slot': 'Please choose a time slot.',
+  'contact.f.messagePh': 'What would you like to tell us about the drinks, the café or the website…',
+  'contact.f.submit': 'Send feedback',
   'contact.err.message': 'Your message needs at least 10 characters.',
-  'contact.success.title': 'Thank you! Your request has been sent.',
-  'contact.success.text': 'Ban Sac Viet will confirm within 24 hours. Here is a summary of your details:',
-  'contact.success.again': 'Send another request',
+  'contact.success.title': 'Thank you for your feedback!',
+  'contact.success.text': 'Ban Sac Viet has received your message.',
+  'contact.success.again': 'Send more feedback',
   'contact.info.title': 'Café information',
   'contact.info.address': 'Address',
   'contact.info.hours': 'Opening hours',
@@ -794,10 +764,19 @@ const EN = {
   'cart.continue': 'Continue browsing',
   'modal.close': 'Close',
   'co.title': 'Confirm your order',
-  'co.text': 'No account needed — just fill in delivery details and we will call to confirm.',
-  'co.receiver': 'Recipient',
-  'co.name': 'Recipient name',
+  'co.receiver': 'Your details',
+  'co.name': 'Full name',
   'co.phone': 'Phone number',
+  'co.type': 'How would you like to order?',
+  'co.typeTable': 'Dine-in',
+  'co.typeTableText': 'At your table in the café, no delivery fee',
+  'co.typeOnline': 'Online order',
+  'co.typeOnlineText': 'Delivered to your address',
+  'co.table': 'Table number',
+  'co.tablePh': 'E.g. 12',
+  'co.errTable': 'Please enter the number shown on your table.',
+  'co.counter': 'Pay at the counter',
+  'co.counterText': 'Pay by cash or card at the cashier.',
   'co.address': 'Delivery address',
   'co.city': 'Province / City',
   'co.ward': 'Ward',
@@ -814,7 +793,7 @@ const EN = {
   'co.voucher': 'Voucher code',
   'co.apply': 'Apply',
   'co.submit': 'Place order',
-  'co.errName': 'Please enter the recipient’s name.',
+  'co.errName': 'Please enter your name.',
   'co.errPhone': 'Phone number must have 10 digits and start with 0.',
   'co.errCity': 'Please choose a province/city.',
   'co.errWard': 'Please enter the ward.',
@@ -829,6 +808,8 @@ const state = {
   lang: storage.get(STORAGE_KEYS.lang, 'vi') === 'en' ? 'en' : 'vi',
   cart: Array.isArray(storage.get(STORAGE_KEYS.cart, [])) ? storage.get(STORAGE_KEYS.cart, []) : [],
   orderNote: storage.get(STORAGE_KEYS.note, ''),
+  /* Hình thức đặt món: 'table' = khách tại bàn (không tính phí giao), 'online' = giao tận nơi */
+  orderType: storage.get(STORAGE_KEYS.orderType, 'online') === 'table' ? 'table' : 'online',
   voucher: null,
   pd: null,              // Trạng thái modal chi tiết món đang mở
   menu: { query: '', sort: 'default', mood: null },
@@ -883,32 +864,49 @@ function injectSharedComponents() {
     <div class="modal__backdrop" data-close-modal></div>
     <div class="modal__dialog">
       <button class="modal__close" type="button" data-close-modal aria-label="Đóng" data-i18n-aria="modal.close">${ICON.close}</button>
-      <div class="checkout" id="checkoutMain">
+      <div class="checkout" id="checkoutMain" data-type="online">
         <h2 id="checkoutTitle" data-i18n="co.title">Xác nhận đơn hàng</h2>
-        <p class="muted mb-0" data-i18n="co.text">Không cần tài khoản — chỉ cần điền thông tin giao hàng, chúng tôi sẽ gọi xác nhận.</p>
         <form class="checkout__grid" id="checkoutForm" novalidate>
           <div>
             <fieldset>
-              <legend data-i18n="co.receiver">Người nhận</legend>
+              <legend data-i18n="co.type">Hình thức đặt món</legend>
+              <div class="order-type">
+                <label class="order-type__opt">
+                  <input type="radio" name="coType" value="table">
+                  <span>${ICON.cup}<strong data-i18n="co.typeTable">Khách tại bàn</strong><small data-i18n="co.typeTableText">Dùng tại quán, không tính phí giao hàng</small></span>
+                </label>
+                <label class="order-type__opt">
+                  <input type="radio" name="coType" value="online">
+                  <span>${ICON.bike}<strong data-i18n="co.typeOnline">Khách online</strong><small data-i18n="co.typeOnlineText">Giao tận nơi theo địa chỉ của bạn</small></span>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend data-i18n="co.receiver">Thông tin của bạn</legend>
               <div class="form-grid">
                 <div class="field">
-                  <label for="coName"><span data-i18n="co.name">Họ tên người nhận</span> <span class="req">*</span></label>
+                  <label for="coName"><span data-i18n="co.name">Họ tên</span> <span class="req">*</span></label>
                   <input class="input" type="text" id="coName" autocomplete="name" required>
-                  <span class="field__error" data-i18n="co.errName">Vui lòng nhập họ tên người nhận.</span>
+                  <span class="field__error" data-i18n="co.errName">Vui lòng nhập họ tên.</span>
                 </div>
-                <div class="field">
+                <div class="field" data-for="table">
+                  <label for="coTable"><span data-i18n="co.table">Số bàn</span> <span class="req">*</span></label>
+                  <input class="input" type="text" id="coTable" inputmode="numeric" maxlength="4" placeholder="Vd: 12" data-i18n-placeholder="co.tablePh">
+                  <span class="field__error" data-i18n="co.errTable">Vui lòng nhập số bàn ghi trên bàn của bạn.</span>
+                </div>
+                <div class="field" data-for="online">
                   <label for="coPhone"><span data-i18n="co.phone">Số điện thoại</span> <span class="req">*</span></label>
-                  <input class="input" type="tel" id="coPhone" autocomplete="tel" placeholder="09xx xxx xxx" required>
+                  <input class="input" type="tel" id="coPhone" autocomplete="tel" placeholder="09xx xxx xxx">
                   <span class="field__error" data-i18n="co.errPhone">Số điện thoại gồm 10 chữ số, bắt đầu bằng 0.</span>
                 </div>
               </div>
             </fieldset>
-            <fieldset>
+            <fieldset data-for="online">
               <legend data-i18n="co.address">Địa chỉ giao hàng</legend>
               <div class="form-grid">
                 <div class="field">
                   <label for="coCity"><span data-i18n="co.city">Tỉnh / Thành phố</span> <span class="req">*</span></label>
-                  <select class="select" id="coCity" required>
+                  <select class="select" id="coCity">
                     <option value="TP. Hồ Chí Minh">TP. Hồ Chí Minh</option>
                     <option value="Hà Nội">Hà Nội</option>
                     <option value="Đà Nẵng">Đà Nẵng</option>
@@ -921,12 +919,12 @@ function injectSharedComponents() {
                 </div>
                 <div class="field">
                   <label for="coWard"><span data-i18n="co.ward">Phường / Xã</span> <span class="req">*</span></label>
-                  <input class="input" type="text" id="coWard" placeholder="Vd: Phường Bến Nghé" data-i18n-placeholder="co.wardPh" required>
+                  <input class="input" type="text" id="coWard" placeholder="Vd: Phường Bến Nghé" data-i18n-placeholder="co.wardPh">
                   <span class="field__error" data-i18n="co.errWard">Vui lòng nhập Phường/Xã.</span>
                 </div>
                 <div class="field field--full">
                   <label for="coStreet"><span data-i18n="co.street">Số nhà, tên đường</span> <span class="req">*</span></label>
-                  <input class="input" type="text" id="coStreet" autocomplete="street-address" placeholder="Vd: 68 Lê Thánh Tôn" data-i18n-placeholder="co.streetPh" required>
+                  <input class="input" type="text" id="coStreet" autocomplete="street-address" placeholder="Vd: 68 Lê Thánh Tôn" data-i18n-placeholder="co.streetPh">
                   <span class="field__error" data-i18n="co.errStreet">Vui lòng nhập số nhà và tên đường.</span>
                 </div>
               </div>
@@ -935,7 +933,8 @@ function injectSharedComponents() {
               <legend data-i18n="co.payment">Phương thức thanh toán</legend>
               <label class="radio-card">
                 <input type="radio" name="coPay" value="cod" checked>
-                <span><strong data-i18n="co.cod">Thanh toán khi nhận hàng</strong><small data-i18n="co.codText">Trả tiền mặt khi nhận được nước.</small></span>
+                <span data-for="online"><strong data-i18n="co.cod">Thanh toán khi nhận hàng</strong><small data-i18n="co.codText">Trả tiền mặt khi nhận được nước.</small></span>
+                <span data-for="table"><strong data-i18n="co.counter">Thanh toán tại quầy</strong><small data-i18n="co.counterText">Trả tiền mặt hoặc quẹt thẻ tại quầy thu ngân.</small></span>
               </label>
               <label class="radio-card">
                 <input type="radio" name="coPay" value="bank">
@@ -961,7 +960,6 @@ function injectSharedComponents() {
       <div class="checkout form-success" id="checkoutSuccess" role="status" tabindex="-1">
         <div class="success-icon">${ICON.check}</div>
         <h2 data-i18n="co.successTitle">Đặt hàng thành công!</h2>
-        <p class="muted" id="coSuccessText"></p>
         <ul class="summary-list" id="coSuccessList"></ul>
         <div class="cta-row">
           <button class="btn btn--dark" type="button" data-close-modal data-i18n="co.done">Hoàn tất</button>
@@ -1414,7 +1412,7 @@ function computeTotals() {
   const subtotal = state.cart.reduce((sum, item) => sum + itemUnitPrice(item) * item.qty, 0);
   const rate = state.voucher ? VOUCHERS[state.voucher] || 0 : 0;
   const discount = Math.round(subtotal * rate);
-  const shipping = subtotal === 0 || subtotal >= FREE_SHIP_FROM ? 0 : SHIPPING_FEE;
+  const shipping = state.orderType === 'table' || subtotal === 0 || subtotal >= FREE_SHIP_FROM ? 0 : SHIPPING_FEE;
   return { subtotal, discount, shipping, total: subtotal - discount + shipping };
 }
 
@@ -1510,6 +1508,7 @@ function renderCart(bump = false) {
   const totals = computeTotals();
   const left = FREE_SHIP_FROM - totals.subtotal;
   const progress = Math.min(100, (totals.subtotal / FREE_SHIP_FROM) * 100);
+  $('#shipHint').hidden = state.orderType === 'table';
   $('#shipHint').innerHTML = `${left > 0 ? t('freeShipLeft', formatPrice(left)) : t('freeShipDone')}
     <div class="ship-progress"><i style="width: ${progress}%"></i></div>`;
   $('#cartTotals').innerHTML = totalsHtml(totals);
@@ -1522,7 +1521,7 @@ function totalsHtml(totals) {
   return `
     <div class="totals__row"><span>${t('subtotal')}</span><span>${formatPrice(totals.subtotal)}</span></div>
     ${totals.discount ? `<div class="totals__row totals__row--discount"><span>${t('discount')} (${state.voucher})</span><span>−${formatPrice(totals.discount)}</span></div>` : ''}
-    <div class="totals__row"><span>${t('shipping')}</span><span>${totals.shipping ? formatPrice(totals.shipping) : t('free')}</span></div>
+    ${state.orderType === 'table' ? '' : `<div class="totals__row"><span>${t('shipping')}</span><span>${totals.shipping ? formatPrice(totals.shipping) : t('free')}</span></div>`}
     <div class="totals__row totals__row--total"><span>${t('total')}</span><span>${formatPrice(totals.total)}</span></div>`;
 }
 
@@ -1607,6 +1606,8 @@ function openCheckout() {
   }
   $('#checkoutMain').style.display = '';
   $('#checkoutSuccess').classList.remove('is-visible');
+  modal.classList.remove('is-done');
+  setOrderType(state.orderType);
   renderCheckoutSummary();
   openModal(modal);
 }
@@ -1620,6 +1621,21 @@ function renderCheckoutSummary() {
     return `<li><span>${tx(product.name)} × ${item.qty}<small>${optionLabel(item)}</small></span><strong>${formatPrice(itemUnitPrice(item) * item.qty)}</strong></li>`;
   }).join('');
   $('#coTotals').innerHTML = totalsHtml(computeTotals());
+}
+
+/** Chuyển giữa "Khách tại bàn" và "Khách online": ẩn/hiện trường nhập và tính lại phí giao hàng */
+function setOrderType(type) {
+  state.orderType = type === 'table' ? 'table' : 'online';
+  storage.set(STORAGE_KEYS.orderType, state.orderType);
+  const main = $('#checkoutMain');
+  if (main) {
+    main.dataset.type = state.orderType;
+    const radio = $(`input[name="coType"][value="${state.orderType}"]`, main);
+    if (radio) radio.checked = true;
+    $$('[data-for] .input, [data-for] .select', main).forEach((input) => setFieldError(input, false));
+  }
+  renderCheckoutSummary();
+  renderCart();
 }
 
 function setFieldError(input, hasError) {
@@ -1675,21 +1691,31 @@ function initCheckout() {
     input.addEventListener('input', () => setFieldError(input, false));
   });
 
+  $$('input[name="coType"]', form).forEach((radio) => {
+    radio.addEventListener('change', () => setOrderType(radio.value));
+  });
+
   form.addEventListener('submit', (event) => {
     event.preventDefault();
+    const isTable = state.orderType === 'table';
     const name = $('#coName');
+    const table = $('#coTable');
     const phone = $('#coPhone');
     const city = $('#coCity');
     const ward = $('#coWard');
     const street = $('#coStreet');
 
-    const results = [
-      setFieldError(name, name.value.trim().length < 2),
-      setFieldError(phone, !PHONE_RE.test(phone.value.replace(/[\s.-]/g, ''))),
-      setFieldError(city, !city.value),
-      setFieldError(ward, ward.value.trim().length < 2),
-      setFieldError(street, street.value.trim().length < 3)
-    ];
+    const results = [setFieldError(name, name.value.trim().length < 2)];
+    if (isTable) {
+      results.push(setFieldError(table, !/^\d{1,4}$/.test(table.value.trim())));
+    } else {
+      results.push(
+        setFieldError(phone, !PHONE_RE.test(phone.value.replace(/[\s.-]/g, ''))),
+        setFieldError(city, !city.value),
+        setFieldError(ward, ward.value.trim().length < 2),
+        setFieldError(street, street.value.trim().length < 3)
+      );
+    }
     if (results.includes(false)) {
       const firstError = $('.has-error .input, .has-error .select', form);
       if (firstError) firstError.focus();
@@ -1699,17 +1725,15 @@ function initCheckout() {
     const totals = computeTotals();
     const pay = $('input[name="coPay"]:checked', form).value;
     const code = `BSV-${Date.now().toString().slice(-6)}`;
-    const address = `${street.value.trim()}, ${ward.value.trim()}, ${city.value}`;
+    const payText = pay === 'bank' ? t('bank') : (isTable ? t('counter') : t('cod'));
+    const rows = isTable
+      ? [[t('orderCode'), code], [t('customer'), escapeHtml(name.value.trim())], [t('tableNo'), escapeHtml(table.value.trim())]]
+      : [[t('orderCode'), code], [t('receiver'), escapeHtml(name.value.trim())], [t('phone'), escapeHtml(phone.value.trim())],
+        [t('address'), escapeHtml(`${street.value.trim()}, ${ward.value.trim()}, ${city.value}`)]];
+    rows.push([t('payment'), payText], [t('total'), formatPrice(totals.total)]);
+    $('#coSuccessList').innerHTML = rows.map(([label, value]) => `<li><span>${label}</span><span>${value}</span></li>`).join('');
 
-    $('#coSuccessText').textContent = t('orderSuccess', name.value.trim());
-    $('#coSuccessList').innerHTML = `
-      <li><span>${t('orderCode')}</span><span>${code}</span></li>
-      <li><span>${t('receiver')}</span><span>${escapeHtml(name.value.trim())}</span></li>
-      <li><span>${t('phone')}</span><span>${escapeHtml(phone.value.trim())}</span></li>
-      <li><span>${t('address')}</span><span>${escapeHtml(address)}</span></li>
-      <li><span>${t('payment')}</span><span>${pay === 'bank' ? t('bank') : t('cod')}</span></li>
-      <li><span>${t('total')}</span><span>${formatPrice(totals.total)}</span></li>`;
-
+    $('#checkoutModal').classList.add('is-done');
     $('#checkoutMain').style.display = 'none';
     const success = $('#checkoutSuccess');
     success.classList.add('is-visible');
@@ -1921,79 +1945,24 @@ function initContactPage() {
   const form = $('#contactForm');
   if (!form) return;
 
-  const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-  const fields = {
-    name: $('#cName'),
-    email: $('#cEmail'),
-    phone: $('#cPhone'),
-    date: $('#cDate'),
-    topic: $('#cTopic'),
-    message: $('#cMessage')
-  };
-
-  /* Không cho chọn ngày trong quá khứ */
-  const today = new Date();
-  const todayStr = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
-  fields.date.min = todayStr;
-
+  const message = $('#cMessage');
   const counter = $('#cCounter');
-  fields.message.addEventListener('input', () => {
-    counter.textContent = `${fields.message.value.length}/500`;
+  const validate = () => setFieldError(message, message.value.trim().length < 10);
+
+  message.addEventListener('input', () => {
+    counter.textContent = `${message.value.length}/500`;
+    if (message.closest('.field').classList.contains('has-error')) validate();
   });
-
-  const rules = {
-    name: (v) => v.trim().length >= 2,
-    email: (v) => EMAIL_RE.test(v.trim()),
-    phone: (v) => PHONE_RE.test(v.replace(/[\s.-]/g, '')),
-    date: (v) => Boolean(v) && v >= todayStr,
-    topic: (v) => Boolean(v),
-    message: (v) => v.trim().length >= 10
-  };
-
-  const validateField = (key) => setFieldError(fields[key], !rules[key](fields[key].value));
-  const slotFieldset = $('input[name="slot"]', form).closest('.field');
-  const validateSlot = () => {
-    const ok = Boolean($('input[name="slot"]:checked', form));
-    slotFieldset.classList.toggle('has-error', !ok);
-    return ok;
-  };
-
-  Object.keys(fields).forEach((key) => {
-    const el = fields[key];
-    el.addEventListener('blur', () => {
-      if (el.value) validateField(key);
-    });
-    el.addEventListener('input', () => {
-      if (el.closest('.field').classList.contains('has-error')) validateField(key);
-    });
-    el.addEventListener('change', () => {
-      if (el.closest('.field').classList.contains('has-error')) validateField(key);
-    });
+  message.addEventListener('blur', () => {
+    if (message.value) validate();
   });
-  $$('input[name="slot"]', form).forEach((radio) => radio.addEventListener('change', validateSlot));
 
   form.addEventListener('submit', (event) => {
     event.preventDefault();
-    const results = Object.keys(fields).map(validateField);
-    results.push(validateSlot());
-    if (results.includes(false)) {
-      const first = $('.has-error input, .has-error select, .has-error textarea', form);
-      if (first) first.focus();
+    if (!validate()) {
+      message.focus();
       return;
     }
-
-    const topicText = fields.topic.options[fields.topic.selectedIndex].text;
-    const slotValue = $('input[name="slot"]:checked', form).value;
-    const dateText = new Date(`${fields.date.value}T00:00:00`).toLocaleDateString(state.lang === 'en' ? 'en-GB' : 'vi-VN');
-
-    $('#contactSummary').innerHTML = `
-      <li><span>${state.lang === 'en' ? 'Name' : 'Họ tên'}</span><span>${escapeHtml(fields.name.value.trim())}</span></li>
-      <li><span>Email</span><span>${escapeHtml(fields.email.value.trim())}</span></li>
-      <li><span>${t('phone')}</span><span>${escapeHtml(fields.phone.value.trim())}</span></li>
-      <li><span>${t('topic')}</span><span>${escapeHtml(topicText)}</span></li>
-      <li><span>${t('date')}</span><span>${dateText} · ${t(slotValue)}</span></li>
-      <li><span>${t('newsletter')}</span><span>${$('#cNewsletter').checked ? t('yes') : t('no')}</span></li>`;
-
     $('#contactFormWrap').hidden = true;
     const success = $('#contactSuccess');
     success.classList.add('is-visible');
@@ -2004,10 +1973,10 @@ function initContactPage() {
   $('#contactReset').addEventListener('click', () => {
     form.reset();
     counter.textContent = '0/500';
-    $$('.has-error', form).forEach((el) => el.classList.remove('has-error'));
+    setFieldError(message, false);
     $('#contactSuccess').classList.remove('is-visible');
     $('#contactFormWrap').hidden = false;
-    fields.name.focus();
+    message.focus();
   });
 }
 
