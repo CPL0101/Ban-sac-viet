@@ -11,3 +11,6 @@ beans/arabica.jpg | Coffee cherries on bush at Fairview Estate, Kiambu, KE.jpg |
 banner/kham-pha.jpg | Beans Drying Coffee Robusta Balamuri Coorg Feb24 A7C 09491.jpg | Timothy A. Gonsalves | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Beans_Drying_Coffee_Robusta_Balamuri_Coorg_Feb24_A7C_09491.jpg
 banner/ve-nhom.jpg | Roasted arabica coffee beans Minca.jpg | Roger Burger | CC0 | https://commons.wikimedia.org/wiki/File:Roasted_arabica_coffee_beans_Minca.jpg
 beans/phoi-tron.jpg | Coffee beans roasted.jpg | Sridhar Rao | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Coffee_beans_roasted.jpg
+story/chang-4b.jpg | Ca Phe Sua Da.jpg | Clarin | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Ca_Phe_Sua_Da.jpg
+story/chang-1b.jpg | Coffea canephora 1 at Aanakkulam.jpg | Jeevan Jose, Kerala, India | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Coffea_canephora_1_at_Aanakkulam.jpg
+story/chang-2b.jpg | Hand holding coffee cherries.jpg | Daniel Case | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hand_holding_coffee_cherries.jpg
