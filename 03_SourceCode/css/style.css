@@ -4070,3 +4070,31 @@ em {
     aspect-ratio: 3 / 4;
   }
 }
+
+.about-cta {
+  margin-top: var(--space-8);
+}
+
+/* Điện thoại hẹp (≤ 400px): thu gọn header để logo + nút không tràn ngang */
+@media (max-width: 400px) {
+  .site-header__inner {
+    gap: var(--space-2);
+  }
+
+  .brand__logo {
+    width: 32px;
+    height: 32px;
+  }
+
+  .brand__name {
+    font-size: 0.92rem;
+  }
+
+  .brand__sub {
+    letter-spacing: 0.22em;
+  }
+
+  .header-actions {
+    gap: 2px;
+  }
+}
