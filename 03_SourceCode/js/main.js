@@ -710,7 +710,7 @@ const EN = {
   'detail.hero.title': 'Discover Vietnamese Coffee: More Than a Familiar Drink',
   'detail.hero.text': 'Every cup of coffee has its own story. Follow the journey behind the bold flavour of Vietnamese coffee beans.',
   'detail.tab1': 'The 4 stages',
-  'detail.tab2': 'Varieties &amp; Roasts',
+  'detail.tab2': 'Varieties and Roasts',
   'detail.tab3': 'Brewing guide',
   'detail.journey.eyebrow': '01',
   'detail.journey.title': 'The 4 stages behind Vietnamese coffee beans',
@@ -740,7 +740,7 @@ const EN = {
   'detail.region3.bean': 'Arabica',
   'detail.region3.text': 'A cool climate and year-round mist make Arabica grow more slowly, creating a gentle bright acidity and signature fruity aromas.',
   'detail.beans.eyebrow': '03',
-  'detail.beans.title': 'Decoding Varieties &amp; Roast Levels',
+  'detail.beans.title': 'Varieties and Roast Levels',
   'detail.beans.text': 'Three key varieties, three distinct personalities. The bars help you quickly picture the bitterness, acidity and body of each.',
   'detail.bean1.origin': 'Dak Lak, Gia Lai — red basalt soil',
   'detail.bean2.origin': 'Lam Dong — 1,600m plateau',
@@ -752,19 +752,15 @@ const EN = {
   'detail.roast3.title': 'Medium-Dark Roast',
   'detail.roast3.text': 'Full body, cocoa and dark chocolate notes, smooth bitterness. The soul of traditional phin and iced milk coffee.',
   'detail.brew.eyebrow': '04',
-  'detail.brew.title': 'Brewing Guide &amp; the Art of Tasting',
-  'detail.brew.text': 'Watch the video, turn on café ambience and brew a perfect aluminium phin in just 4 steps.',
+  'detail.brew.title': 'Brewing Guide and the Art of Tasting',
+  'detail.brew.text': 'Watch the video, put on some background music and brew a perfect aluminium-phin cup in just 4 steps.',
   'detail.media.noVideo': 'Your browser does not support HTML5 video.',
   'detail.media.videoCaption': 'Phin brewing tutorial video',
-  'detail.media.title': 'The phin ritual in 60 seconds',
+  'detail.media.title': 'The phin ritual, step by step',
   'detail.media.text': 'Watch the drip rhythm, crema colour and blooming — small details that make a great phin.',
-  'detail.media.audioTitle': 'Saigon café ambience',
+  'detail.media.audioTitle': 'Relaxing piano music',
   'detail.media.audioText': 'Play it while reading the guide',
   'detail.media.noAudio': 'Your browser does not support HTML5 audio.',
-  'detail.param1': 'Ground coffee',
-  'detail.param2': 'Hot water',
-  'detail.param3': 'Water temperature',
-  'detail.param4': 'Extraction time',
   'detail.step1.title': 'Rinse the phin &amp; bloom',
   'detail.step1.text': 'Rinse the phin and glass with boiling water. Add 20g of ground coffee, pour in about 20ml of hot water and wait 45 seconds for the grounds to bloom evenly.',
   'detail.step2.title': 'Pour and let it drip',
@@ -802,6 +798,8 @@ const EN = {
   'contact.hero.title': 'Share Your Feedback',
   'contact.hero.text': 'Did today’s coffee, the café or this website live up to your expectations? Leave us a few lines — the Ban Sac Viet team reads every message carefully.',
   'contact.form.title': 'Send us your feedback',
+  'contact.form.intro': 'Every message is read carefully by the Ban Sac Viet team and used to improve our drinks, our café space and this website.',
+  'contact.form.note': 'No personal details needed — feedback is completely anonymous.',
   'contact.f.message': 'Message',
   'contact.f.messagePh': 'What would you like to tell us about the drinks, the café or the website…',
   'contact.f.submit': 'Send feedback',
@@ -1380,12 +1378,12 @@ function renderProductModal() {
 
         <div class="pd__buy">
           <span class="muted">${t('total')}</span>
+          <button class="pd__share" type="button" id="pdShare" aria-label="${bean ? t('shareBean') : t('share')}" title="${bean ? t('shareBean') : t('share')}">${ICON.share}</button>
           <span class="pd__total" id="pdTotal">${formatPrice(pdUnitPrice() * pd.qty)}</span>
           <div class="pd__buy-actions">
             <button class="btn btn--outline" type="button" id="pdAdd">${ICON.cart}<span>${t('addToCart')}</span></button>
             <button class="btn btn--primary" type="button" id="pdBuy">${t('buyNow')}</button>
           </div>
-          <button class="context-link pd__share" type="button" id="pdShare">${ICON.share}<span>${bean ? t('shareBean') : t('share')}</span></button>
         </div>
       </div>
     </div>`;

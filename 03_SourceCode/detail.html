@@ -77,7 +77,7 @@
         <ul class="subnav__list">
           <li><a class="subnav__link is-active" href="#journey"><span>01</span><b data-i18n="detail.tab1">4 chặng</b></a></li>
           <li><a class="subnav__link" href="#regions"><span>02</span><b data-i18n="detail.tabRegions">Vùng trồng</b></a></li>
-          <li><a class="subnav__link" href="#beans"><span>03</span><b data-i18n="detail.tab2">Giống hạt &amp; Mức rang</b></a></li>
+          <li><a class="subnav__link" href="#beans"><span>03</span><b data-i18n="detail.tab2">Giống hạt và Mức rang</b></a></li>
           <li><a class="subnav__link" href="#brewing"><span>04</span><b data-i18n="detail.tab3">Cẩm nang pha chế</b></a></li>
         </ul>
       </div>
@@ -87,7 +87,7 @@
     <section class="section" id="journey" aria-labelledby="journey-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="detail.journey.eyebrow">01</p>
+          <p class="eyebrow eyebrow--num" data-i18n="detail.journey.eyebrow">01</p>
           <h2 id="journey-title" data-i18n="detail.journey.title">4 chặng làm nên hạt cà phê Việt</h2>
           <p class="prose muted" data-i18n="detail.journey.text">Không vội vàng hay chạy theo số lượng, Bản Sắc Việt đi qua 4 chặng làm thủ công để giữ trọn vị ngon thật nhất của hạt cà phê.</p>
         </div>
@@ -152,7 +152,7 @@
     <section class="section section--alt" id="regions" aria-labelledby="regions-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="detail.regions.eyebrow">02</p>
+          <p class="eyebrow eyebrow--num" data-i18n="detail.regions.eyebrow">02</p>
           <h2 id="regions-title" data-i18n="detail.regions.title">Vùng trồng</h2>
           <p class="prose muted" data-i18n="detail.regions.text">Ba vùng đất, ba khí hậu khác nhau tạo nên tính cách riêng cho từng hạt cà phê của Bản Sắc Việt.</p>
         </div>
@@ -190,8 +190,8 @@
     <section class="section" id="beans" aria-labelledby="beans-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="detail.beans.eyebrow">03</p>
-          <h2 id="beans-title" data-i18n="detail.beans.title">Giải mã Giống hạt &amp; Mức rang</h2>
+          <p class="eyebrow eyebrow--num" data-i18n="detail.beans.eyebrow">03</p>
+          <h2 id="beans-title" data-i18n="detail.beans.title">Giống hạt và Mức Rang</h2>
           <p class="prose muted" data-i18n="detail.beans.text">Ba giống hạt chủ lực, ba tính cách khác biệt. Thanh chỉ số giúp bạn hình dung nhanh vị đắng, độ chua và độ dày vị (body) của từng loại.</p>
         </div>
 
@@ -256,15 +256,15 @@
     <section class="section section--alt" id="brewing" aria-labelledby="brewing-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="detail.brew.eyebrow">04</p>
-          <h2 id="brewing-title" data-i18n="detail.brew.title">Cẩm nang Pha chế &amp; Nghệ thuật Thưởng thức</h2>
-          <p class="prose muted" data-i18n="detail.brew.text">Xem video, bật âm thanh không gian quán và tự tay pha một ly phin nhôm chuẩn vị chỉ với 4 bước.</p>
+          <p class="eyebrow eyebrow--num" data-i18n="detail.brew.eyebrow">04</p>
+          <h2 id="brewing-title" data-i18n="detail.brew.title">Cẩm nang Pha chế và Nghệ thuật Thưởng thức</h2>
+          <p class="prose muted" data-i18n="detail.brew.text">Xem video, bật nhạc nền và tự tay pha một ly phin nhôm chuẩn vị chỉ với 4 bước.</p>
         </div>
 
         <!-- Khối Multimedia: Video + Audio HTML5 -->
         <div class="media-frame reveal">
           <figure class="media-frame__video mb-0">
-            <video controls preload="metadata" playsinline poster="assets/images/story/chang-5.jpg">
+            <video controls preload="metadata" playsinline poster="assets/images/story/video-poster.jpg">
               <source src="assets/media/pha-phin.mp4" type="video/mp4">
               <p data-i18n="detail.media.noVideo">Trình duyệt của bạn không hỗ trợ video HTML5.</p>
             </video>
@@ -273,33 +273,26 @@
           <div class="media-frame__side">
             <div>
               <p class="eyebrow eyebrow--light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg>Video</p>
-              <h3 data-i18n="detail.media.title">Nghi thức pha phin trong 60 giây</h3>
+              <h3 data-i18n="detail.media.title">Nghi thức pha phin từng bước</h3>
               <p data-i18n="detail.media.text">Quan sát nhịp nhỏ giọt, màu crema và cách ủ bột — những chi tiết nhỏ quyết định một ly phin ngon.</p>
             </div>
             <div class="audio-card">
               <div class="audio-card__head">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>
                 <div>
-                  <strong data-i18n="detail.media.audioTitle">Âm thanh quán cà phê Sài Gòn</strong>
-                  <span data-i18n="detail.media.audioText">Bật nền khi đọc cẩm nang</span>
+                  <strong data-i18n="detail.media.audioTitle">Nhạc piano thư giãn</strong>
+                  <span data-i18n="detail.media.audioText">Bật nhạc nền khi đọc cẩm nang</span>
                 </div>
                 <span class="eq" id="audioEq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
               </div>
               <audio id="ambienceAudio" controls preload="none" loop>
-                <source src="assets/media/coffee-ambience.mp3" type="audio/mpeg">
+                <source src="assets/media/nhac-nen.m4a" type="audio/mp4">
                 <span data-i18n="detail.media.noAudio">Trình duyệt của bạn không hỗ trợ audio HTML5.</span>
               </audio>
             </div>
           </div>
         </div>
 
-        <!-- Thông số pha phin -->
-        <ul class="brew-params">
-          <li class="brew-param reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="6.5" ry="9" transform="rotate(35 12 12)"/><path d="M8.5 17.5c1.5-3 5.5-8 7-11"/></svg><strong>20g</strong><span data-i18n="detail.param1">Bột cà phê</span></li>
-          <li class="brew-param reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg><strong>80ml</strong><span data-i18n="detail.param2">Nước nóng</span></li>
-          <li class="brew-param reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v7"/></svg><strong>92–95°C</strong><span data-i18n="detail.param3">Nhiệt độ nước</span></li>
-          <li class="brew-param reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg><strong>4–5′</strong><span data-i18n="detail.param4">Thời gian chiết</span></li>
-        </ul>
 
         <!-- 4 bước pha phin -->
         <ol class="steps">
