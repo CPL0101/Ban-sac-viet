@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&amp;display=swap">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/main.js" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261219b">
+  <script src="js/main.js?v=20261219b" defer></script>
 </head>
 <body data-page="menu">
   <a class="skip-link" href="#main" data-i18n="common.skip">Bỏ qua tới nội dung chính</a>
@@ -102,13 +102,13 @@
               <option value="body-desc" data-i18n="menu.sort.bodyDesc">Độ đậm giảm dần</option>
             </select>
           </div>
-          <nav class="cat-nav" aria-label="Nhóm món">
-            <a class="chip" href="#group-2"><span data-i18n="menu.group2.short">Sáng Tạo Bản Địa</span></a>
-            <a class="chip" href="#group-1"><span data-i18n="menu.group1.short">Truyền Thống</span></a>
-            <a class="chip" href="#group-3"><span data-i18n="menu.group3.short">Pha Máy &amp; Ủ Lạnh</span></a>
-            <a class="chip" href="#group-4"><span data-i18n="menu.group4.short">Hạt cà phê</span></a>
-          </nav>
         </div>
+        <nav class="cat-nav" id="catNav" aria-label="Nhóm món">
+          <a class="chip" href="#group-2"><span data-i18n="menu.group2.short">Sáng Tạo Bản Địa</span></a>
+          <a class="chip" href="#group-1"><span data-i18n="menu.group1.short">Truyền Thống</span></a>
+          <a class="chip" href="#group-3"><span data-i18n="menu.group3.short">Pha Máy &amp; Ủ Lạnh</span></a>
+          <a class="chip" href="#group-4"><span data-i18n="menu.group4.short">Hạt cà phê</span></a>
+        </nav>
 
         <!-- ===== 3. DANH MỤC MÓN & HẠT CÀ PHÊ (render bằng JS từ dữ liệu PRODUCTS) ===== -->
         <div id="menuGroups">

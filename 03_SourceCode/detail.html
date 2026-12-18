@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&amp;display=swap">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/main.js" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261219b">
+  <script src="js/main.js?v=20261219b" defer></script>
 </head>
 <body data-page="detail">
   <a class="skip-link" href="#main" data-i18n="common.skip">Bỏ qua tới nội dung chính</a>
@@ -92,7 +92,7 @@
           <p class="prose muted" data-i18n="detail.journey.text">Không vội vàng hay chạy theo số lượng, Bản Sắc Việt đi qua 4 chặng làm thủ công để giữ trọn vị ngon thật nhất của hạt cà phê.</p>
         </div>
 
-        <ol class="process" id="processList">
+        <ol class="process m-swipe" id="processList">
           <li class="process__item reveal" tabindex="0">
             <figure class="process__media">
               <img class="process__img process__img--a" src="assets/images/story/chang-1.jpg" alt="Đồi cà phê trên đất đỏ bazan Tây Nguyên" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
@@ -157,7 +157,7 @@
           <p class="prose muted" data-i18n="detail.regions.text">Ba vùng đất, ba khí hậu khác nhau tạo nên tính cách riêng cho từng hạt cà phê của Bản Sắc Việt.</p>
         </div>
 
-        <div class="grid-3">
+        <div class="grid-3 m-swipe">
           <article class="region-card reveal">
             <img src="assets/images/regions/dak-lak.jpg" alt="Không gian làng cà phê ở Buôn Ma Thuột, Đắk Lắk" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
             <div class="region-card__body">
@@ -195,7 +195,7 @@
           <p class="prose muted" data-i18n="detail.beans.text">Ba giống hạt chủ lực, ba tính cách khác biệt. Thanh chỉ số giúp bạn hình dung nhanh vị đắng, độ chua và độ dày vị (body) của từng loại.</p>
         </div>
 
-        <div class="grid-3">
+        <div class="grid-3 m-swipe">
           <article class="bean-card reveal" id="bean-robusta">
             <img class="bean-card__img" src="assets/images/beans/robusta.jpg" alt="Nhân cà phê Robusta" loading="lazy" onerror="this.onerror=null;this.src='assets/images/fallback.svg'">
             <h3>Fine Robusta Việt Nam</h3>
@@ -229,7 +229,7 @@
         </div>
 
         <!-- Thang đo 3 mức rang -->
-        <div class="roast-scale">
+        <div class="roast-scale m-swipe">
           <article class="roast-card roast-card--light reveal">
             <span class="roast-card__temp">~196–205°C</span>
             <h3 data-i18n="detail.roast1.title">Rang Sáng (Light)</h3>
@@ -295,7 +295,7 @@
 
 
         <!-- 4 bước pha phin -->
-        <ol class="steps">
+        <ol class="steps m-swipe">
           <li class="step reveal">
             <span class="step__num">1</span><span class="step__time">45s</span>
             <h4 data-i18n="detail.step1.title">Tráng phin và ủ cà phê</h4>
