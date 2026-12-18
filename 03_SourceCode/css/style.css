@@ -4227,3 +4227,85 @@ em {
     font-size: 1.6rem;
   }
 }
+
+/* Công nghệ sử dụng: nền sáng, hai nhóm chip (web / AI) */
+.stack-section .section-head p {
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.stack-groups {
+  display: grid;
+  gap: var(--space-5);
+  max-width: 820px;
+  margin: 0 auto var(--space-2);
+}
+
+.stack-group__label {
+  margin-bottom: var(--space-3);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-accent-dark);
+}
+
+.stack-section .stack-list {
+  margin-bottom: 0;
+}
+
+.stack-section .stack-list .chip {
+  background: var(--color-bg);
+  border-color: var(--color-border);
+  color: var(--color-primary);
+}
+
+.stack-section .stack-list .chip svg {
+  color: var(--color-accent-dark);
+}
+
+.stack-section .stack-list .chip--ai {
+  background: rgba(200, 138, 75, 0.12);
+  border-color: rgba(200, 138, 75, 0.45);
+}
+
+/* Công nghệ sử dụng: nền sáng, hai nhóm chip (web / AI) */
+.stack-section .section-head p {
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.stack-groups {
+  display: grid;
+  gap: var(--space-5);
+  max-width: 820px;
+  margin: 0 auto var(--space-2);
+}
+
+.stack-group__label {
+  margin-bottom: var(--space-3);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-accent-dark);
+}
+
+.stack-section .stack-list {
+  margin-bottom: 0;
+}
+
+.stack-section .stack-list .chip {
+  background: var(--color-bg);
+  border-color: var(--color-border);
+  color: var(--color-primary);
+}
+
+.stack-section .stack-list .chip svg {
+  color: var(--color-accent-dark);
+}
+
+.stack-section .stack-list .chip--ai {
+  background: rgba(200, 138, 75, 0.12);
+  border-color: rgba(200, 138, 75, 0.45);
+}

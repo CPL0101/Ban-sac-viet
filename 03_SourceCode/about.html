@@ -67,7 +67,7 @@
         </nav>
         <p class="eyebrow" data-i18n="about.hero.eyebrow">Nhóm 5 • Thiết kế Web Cơ bản</p>
         <h1 data-i18n="about.hero.title">Về Nhóm Thực Hiện &amp; Đồ Án Cà Phê Bản Sắc Việt</h1>
-        <p class="lead" data-i18n="about.hero.text">Đồ án Cà Phê Bản Sắc Việt lấy cảm hứng từ cà phê Việt để dựng một website chỉn chu — rõ từ bài toán UX đến từng dòng code HTML, CSS và JavaScript.</p>
+        <p class="lead" data-i18n="about.hero.text">Đồ án Cà Phê Bản Sắc Việt lấy cảm hứng từ cà phê Việt để dựng một website chỉn chu.</p>
       </div>
     </section>
 
@@ -93,7 +93,7 @@
             <div class="overview-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3z"/></svg></div>
             <h3 data-i18n="about.solution.title">Giải pháp nhóm thực hiện</h3>
             <ul class="check-list">
-              <li data-i18n="about.solution.s1"><strong>Nhận diện thị giác bản địa đương đại:</strong> bảng màu giấy dó – nâu hạt rang – vàng đồng – đỏ bazan, typography Playfair Display &amp; Be Vietnam Pro.</li>
+              <li data-i18n="about.solution.s1"><strong>Nhận diện thị giác bản địa đương đại:</strong> bảng màu nâu hạt rang – vàng đồng – đỏ bazan, typography Playfair Display &amp; Be Vietnam Pro.</li>
               <li data-i18n="about.solution.s2"><strong>Kiến trúc thông tin nông, dễ điều hướng:</strong> Sitemap 3 cấp (quy tắc 3 cú nhấp), liên kết chéo nguồn gốc hạt, cách pha và thực đơn giúp không lạc tầng trên mobile.</li>
               <li data-i18n="about.solution.s3"><strong>Website tĩnh nhẹ, không cần backend:</strong> Dữ liệu món, bộ lọc và giỏ hàng (<code>localStorage</code>) chạy trực tiếp trên trình duyệt, tải nhanh và dễ triển khai.</li>
               <li data-i18n="about.solution.s4"><strong>Đặt món không rào cản:</strong> gợi ý theo tâm trạng, tùy chỉnh ly và thanh toán không cần tài khoản.</li>
@@ -104,14 +104,17 @@
     </section>
 
     <!-- ===== 3. CÔNG NGHỆ SỬ DỤNG ===== -->
-    <section class="section section--dark" aria-labelledby="stack-title">
+    <section class="section section--alt stack-section" aria-labelledby="stack-title">
       <div class="container text-center">
         <div class="section-head section-head--center reveal">
           <p class="eyebrow" data-i18n="about.stack.eyebrow">Công nghệ sử dụng</p>
           <h2 id="stack-title" data-i18n="about.stack.title">Tối giản công nghệ, làm chủ toàn bộ mã nguồn</h2>
-          <p class="on-dark-muted" data-i18n="about.stack.text">Không framework cồng kềnh — toàn bộ dựng bằng HTML, CSS, JS thuần để giữ sự gọn nhẹ và dễ kiểm soát.</p>
+          <p class="muted" data-i18n="about.stack.text">Không framework cồng kềnh — toàn bộ dựng bằng HTML, CSS, JS thuần để giữ sự gọn nhẹ và dễ kiểm soát. Ý tưởng và kiến trúc thông tin do nhóm tự xây dựng; AI hỗ trợ phần thực hiện kỹ thuật, nhưng nhóm vẫn hiểu và làm chủ toàn bộ mã nguồn.</p>
         </div>
-        <ul class="stack-list reveal">
+        <div class="stack-groups reveal">
+          <div class="stack-group">
+            <p class="stack-group__label" data-i18n="about.stack.web">Nền tảng web</p>
+    <ul class="stack-list">
           <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18c1.1 0 1.5-.8 1.5-1.5 0-1.2-1-1.3-1-2.5 0-.8.7-1.5 1.5-1.5H16a5 5 0 0 0 5-5c0-4.1-4-7.5-9-7.5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg>Figma 12-col</li>
           <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>HTML5</li>
           <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>CSS3 (Flexbox · Grid · Variables)</li>
@@ -119,6 +122,16 @@
           <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>localStorage</li>
           <li class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>i18n VI / EN</li>
         </ul>
+          </div>
+          <div class="stack-group">
+            <p class="stack-group__label" data-i18n="about.stack.ai">AI hỗ trợ kỹ thuật</p>
+            <ul class="stack-list">
+          <li class="chip chip--ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>Claude</li>
+          <li class="chip chip--ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>Gemini</li>
+          <li class="chip chip--ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>ChatGPT</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -138,9 +151,9 @@
             </div>
             <div class="team-card__body">
               <h3 class="team-card__name">Cao Phú Lộc</h3>
-              <p class="team-card__role" data-i18n="team.loc.role">Nhóm trưởng (Project Lead &amp; UI/UX Designer)</p>
+              <p class="team-card__role" data-i18n="team.loc.role">Nhóm trưởng (Project Lead &amp; Frontend Developer)</p>
               <blockquote class="team-card__quote" data-i18n="team.loc.quote">“Một giao diện tốt không chỉ đẹp mắt mà phải kể được câu chuyện văn hóa ngay từ cú chạm đầu tiên.”</blockquote>
-              <p class="team-card__task" data-i18n="team.loc.task">Điều phối tiến độ, định hướng concept &amp; Design System, thiết kế Wireframe/UI và kiểm soát chất lượng tổng thể.</p>
+              <p class="team-card__task" data-i18n="team.loc.task">Điều phối tiến độ, định hướng concept &amp; Design System, phụ trách kỹ thuật, sử dụng công nghệ lập trình và AI để hiện thực hoá website.</p>
               <p class="team-card__fav mb-0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></svg><span><span data-i18n="about.team.fav">Món yêu thích:</span> <a href="menu.html?item=den-phin" data-i18n="product.den-phin">Cà phê Đen</a></span></p>
             </div>
           </article>
@@ -151,9 +164,9 @@
             </div>
             <div class="team-card__body">
               <h3 class="team-card__name">Phạm Thị Hà Minh</h3>
-              <p class="team-card__role" data-i18n="team.minh.role">Nghiên cứu Người dùng &amp; Kiến trúc Thông tin (UX Researcher &amp; IA)</p>
-              <blockquote class="team-card__quote" data-i18n="team.minh.quote">“Hiểu đúng điểm đau của người dùng là cách ngắn nhất để tạo ra một trải nghiệm không rào cản.”</blockquote>
-              <p class="team-card__task" data-i18n="team.minh.task">Xây dựng Persona, User Journey Map, Content Inventory &amp; Audit, Card Sorting và Sitemap 3 cấp.</p>
+              <p class="team-card__role" data-i18n="team.minh.role">Thiết kế Giao diện (UI/UX Designer)</p>
+              <blockquote class="team-card__quote" data-i18n="team.minh.quote">“Một bản wireframe rõ ràng giúp giao diện vừa đẹp vừa dễ dùng ngay từ cái nhìn đầu tiên.”</blockquote>
+              <p class="team-card__task" data-i18n="team.minh.task">Vẽ wireframe và thiết kế giao diện website trên Figma.</p>
               <p class="team-card__fav mb-0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></svg><span><span data-i18n="about.team.fav">Món yêu thích:</span> <a href="menu.html?item=muoi-hue" data-i18n="product.muoi-hue">Cà phê Muối Huế</a></span></p>
             </div>
           </article>
@@ -164,9 +177,9 @@
             </div>
             <div class="team-card__body">
               <h3 class="team-card__name">Ngô Mẫn</h3>
-              <p class="team-card__role" data-i18n="team.man.role">Chiến lược Nội dung &amp; Biên tập Song ngữ (Content Strategist &amp; Copywriter)</p>
+              <p class="team-card__role" data-i18n="team.man.role">Kiến trúc Thông tin &amp; Nội dung (Information Architecture &amp; Content)</p>
               <blockquote class="team-card__quote" data-i18n="team.man.quote">“Mỗi hạt cà phê đều có ngôn ngữ riêng — nhiệm vụ của nội dung là giúp mọi người đều đọc hiểu nó.”</blockquote>
-              <p class="team-card__task" data-i18n="team.man.task">Biên soạn toàn bộ nội dung song ngữ VI/EN cho hành trình hạt, giống hạt, cẩm nang pha chế và thực đơn.</p>
+              <p class="team-card__task" data-i18n="team.man.task">Cùng Đình Nguyên xây dựng kiến trúc thông tin (sitemap, cách sắp xếp trang) và biên soạn các nội dung có trong website.</p>
               <p class="team-card__fav mb-0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></svg><span><span data-i18n="about.team.fav">Món yêu thích:</span> <a href="menu.html?item=trung-ha-noi" data-i18n="product.trung-ha-noi">Cà phê Trứng Hà Nội</a></span></p>
             </div>
           </article>
@@ -177,9 +190,9 @@
             </div>
             <div class="team-card__body">
               <h3 class="team-card__name">Đỗ Đình Nguyên</h3>
-              <p class="team-card__role" data-i18n="team.nguyen.role">Thiết kế Giao diện &amp; Dựng Bố cục CSS (UI Designer &amp; Frontend Stylist)</p>
-              <blockquote class="team-card__quote" data-i18n="team.nguyen.quote">“Tỉ lệ khoảng trắng và nhịp điệu thị giác quyết định cảm xúc khi người dùng lướt trang.”</blockquote>
-              <p class="team-card__task" data-i18n="team.nguyen.task">Dựng bố cục Responsive (Flexbox/Grid), tối ưu Typography, hình ảnh lookbook và hiệu ứng chuyển động mượt mà.</p>
+              <p class="team-card__role" data-i18n="team.nguyen.role">Kiến trúc Thông tin &amp; Nội dung (Information Architecture &amp; Content)</p>
+              <blockquote class="team-card__quote" data-i18n="team.nguyen.quote">“Sắp xếp thông tin đúng chỗ giúp người đọc tìm được điều mình cần mà không phải đoán.”</blockquote>
+              <p class="team-card__task" data-i18n="team.nguyen.task">Cùng Ngô Mẫn xây dựng kiến trúc thông tin (sitemap, cách sắp xếp trang) và biên soạn các nội dung có trong website.</p>
               <p class="team-card__fav mb-0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></svg><span><span data-i18n="about.team.fav">Món yêu thích:</span> <a href="menu.html?item=latte" data-i18n="product.latte">Latte Hạt Việt</a></span></p>
             </div>
           </article>
@@ -190,9 +203,9 @@
             </div>
             <div class="team-card__body">
               <h3 class="team-card__name">Tạ Minh Đức</h3>
-              <p class="team-card__role" data-i18n="team.duc.role">Lập trình Tương tác Frontend (Frontend Developer)</p>
-              <blockquote class="team-card__quote" data-i18n="team.duc.quote">“Tương tác mượt mà và phản hồi tức thì giúp trải nghiệm đặt món nhẹ nhàng như một tách cà phê sáng.”</blockquote>
-              <p class="team-card__task" data-i18n="team.duc.task">Lập trình HTML5 ngữ nghĩa, chuyển ngữ VI/EN, tìm kiếm/lọc thực đơn, gợi ý theo tâm trạng, Cart Drawer (localStorage) và kiểm tra form liên hệ.</p>
+              <p class="team-card__role" data-i18n="team.duc.role">Nội dung Tổng thể &amp; Báo cáo (Content Lead &amp; Report)</p>
+              <blockquote class="team-card__quote" data-i18n="team.duc.quote">“Một bản báo cáo chỉn chu là cách để mọi công sức của nhóm được nhìn thấy rõ ràng.”</blockquote>
+              <p class="team-card__task" data-i18n="team.duc.task">Phụ trách nội dung tổng thể và hoàn thiện báo cáo chỉn chu; sàng lọc nội dung của Đình Nguyên và Ngô Mẫn, đồng thời phối hợp với Phú Lộc để triển khai website.</p>
               <p class="team-card__fav mb-0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></svg><span><span data-i18n="about.team.fav">Món yêu thích:</span> <a href="menu.html?item=cold-brew" data-i18n="product.cold-brew">Cold Brew Mơ Rừng</a></span></p>
             </div>
           </article>
@@ -234,7 +247,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p class="mb-0" data-i18n="footer.copy">© 2026 BẢN SẮC VIỆT Coffee — Đồ án Thiết kế Web Cơ bản, Nhóm 5 (D24CQPT01-N).</p>
+        <p class="mb-0" data-i18n="footer.copy">© 2026 BẢN SẮC VIỆT Coffee — Đồ án Thiết kế Web Cơ bản, Nhóm 5 (D24CQPTTK01-N).</p>
       </div>
     </div>
   </footer>

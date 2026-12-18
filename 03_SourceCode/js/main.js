@@ -4,7 +4,7 @@
    -------------------------------------------------------------------------
    MỤC LỤC
    00. Tiện ích chung (helpers)
-   01. Dữ liệu: 9 món (PRODUCTS) & 5 tâm trạng (MOODS)
+   01. Dữ liệu: món & hạt (PRODUCTS) & 5 tâm trạng (MOODS)
    02. Từ điển song ngữ: UI (chuỗi do JS sinh ra) & EN (nội dung tĩnh data-i18n)
    03. Trạng thái & localStorage
    04. Chèn thành phần dùng chung: Cart Drawer, Modal món, Modal thanh toán, Toast
@@ -615,7 +615,7 @@ const EN = {
   'footer.visit': 'Visit us',
   'footer.hours': 'Open 07:00 – 22:00, every day of the week',
   'footer.address': '68 Le Thanh Ton, Ben Nghe Ward, District 1, Ho Chi Minh City',
-  'footer.copy': '© 2026 BAN SAC VIET Coffee — Basic Web Design project, Group 5 (D24CQPT01-N).',
+  'footer.copy': '© 2026 BAN SAC VIET Coffee — Basic Web Design project, Group 5 (D24CQPTTK01-N).',
   'mood.awake': 'Need to wake up',
   'mood.relax': 'Calm &amp; relaxed',
   'mood.sweet': 'Craving something sweet',
@@ -646,7 +646,7 @@ const EN = {
   'home.hero.stat4': 'Rating from regulars',
   'home.hero.stat5': 'Pure, unflavoured beans',
   'home.brand.eyebrow': 'About our brand',
-  'home.brand.title': 'Vietnamese coffee, told in a contemporary voice',
+  'home.brand.title': 'Vietnamese Coffee — Vietnamese Identity',
   'home.brand.tag1': 'Dak Lak • Gia Lai • Cau Dat',
   'home.brand.tag2': 'Bilingual VI / EN',
   'home.brand.b1.title': 'Staying true to native beans',
@@ -656,7 +656,7 @@ const EN = {
   'home.brand.b2.text': 'Whether you drink coffee every morning or are trying a Vietnamese phin for the first time, you can see where the beans come from, learn the basics of brewing and order right on the site — no account needed.',
   'home.brand.b2.link': 'See the Brewing &amp; Tasting Guide',
   'home.featured.title': 'Three flavours that define our identity',
-  'home.featured.all': 'See all 9 drinks on the Menu',
+  'home.featured.all': 'See all drinks on the Menu',
   'home.team.eyebrow': 'The team',
   'home.team.title': '5 students, one love for Vietnamese coffee',
   'home.team.text': 'BAN SAC VIET Coffee is the final project of Group 5 for Basic Web Design — from user research, information architecture and bilingual content to UI and interactive code, everything is handcrafted.',
@@ -665,7 +665,7 @@ const EN = {
   /* Về nhóm */
   'about.hero.eyebrow': 'Group 5 • Basic Web Design',
   'about.hero.title': 'About the Team &amp; the Ban Sac Viet Coffee Project',
-  'about.hero.text': 'The Ban Sac Viet Coffee project draws on Vietnamese coffee to build a polished website — clear from the UX problem down to every line of HTML, CSS and JavaScript.',
+  'about.hero.text': 'The Ban Sac Viet Coffee project draws on Vietnamese coffee to build a polished website.',
   'about.overview.eyebrow': 'Project overview',
   'about.overview.title': 'From a real problem to a design solution',
   'about.problem.title': 'The problem',
@@ -674,7 +674,7 @@ const EN = {
   'about.problem.p3': '<strong>Terminology barrier:</strong> international visitors struggle with local terms like <em>phin</em>, <em>bac xiu</em> or <em>Fine Robusta</em>.',
   'about.problem.p4': '<strong>Experience gap:</strong> between boring static websites and bulky e-commerce systems.',
   'about.solution.title': 'Our solution',
-  'about.solution.s1': '<strong>Contemporary Vietnamese visual identity:</strong> rice-paper, roasted-bean brown, caramel and basalt-red palette with Playfair Display &amp; Be Vietnam Pro.',
+  'about.solution.s1': '<strong>Contemporary Vietnamese visual identity:</strong> a roasted-bean brown, caramel and basalt-red palette with Playfair Display &amp; Be Vietnam Pro.',
   'about.solution.s2': '<strong>Shallow, easy-to-navigate information architecture:</strong> a 3-level sitemap (3-click rule) and cross-links between bean origins, brewing guides and the menu keep users from getting lost on mobile.',
   'about.solution.s3': '<strong>Lightweight static site, no backend:</strong> menu data, filters and the cart (<code>localStorage</code>) run directly in the browser — fast to load and easy to deploy.',
   'about.solution.s4': '<strong>Barrier-free ordering:</strong> mood-based picks, cup customisation and account-free checkout.',
@@ -682,24 +682,26 @@ const EN = {
   'about.team.title': 'Five pieces behind<br> the Ban Sac Viet Coffee project',
   'about.team.leader': 'Team Lead',
   'about.team.fav': 'Favourite drink:',
-  'team.loc.role': 'Project Lead &amp; UI/UX Designer',
+  'team.loc.role': 'Project Lead &amp; Frontend Developer',
   'team.loc.quote': '“A good interface is not just beautiful — it must tell a cultural story from the very first touch.”',
-  'team.loc.task': 'Coordinates the schedule, sets the concept &amp; Design System, designs wireframes/UI and oversees overall quality.',
-  'team.minh.role': 'UX Researcher &amp; Information Architect',
-  'team.minh.quote': '“Truly understanding users’ pain points is the shortest path to a barrier-free experience.”',
-  'team.minh.task': 'Builds Personas, the User Journey Map, Content Inventory &amp; Audit, Card Sorting and the 3-level Sitemap.',
-  'team.man.role': 'Content Strategist &amp; Bilingual Copywriter',
+  'team.loc.task': 'Coordinates the schedule, sets the concept &amp; Design System, leads the technical side and uses programming and AI tools to bring the website to life.',
+  'team.minh.role': 'UI/UX Designer',
+  'team.minh.quote': '“A clear wireframe lets an interface look good and stay easy to use from the very first glance.”',
+  'team.minh.task': 'Draws the wireframes and designs the website interface in Figma.',
+  'team.man.role': 'Information Architecture &amp; Content',
   'team.man.quote': '“Every coffee bean has its own language — content helps everyone understand it.”',
-  'team.man.task': 'Writes all bilingual VI/EN content for the bean journey, varieties, brewing guide and menu.',
-  'team.nguyen.role': 'UI Designer &amp; Frontend Stylist',
-  'team.nguyen.quote': '“White space and visual rhythm shape how people feel as they scroll.”',
-  'team.nguyen.task': 'Builds responsive layouts (Flexbox/Grid), refines typography, lookbook imagery and smooth motion.',
-  'team.duc.role': 'Frontend Developer',
-  'team.duc.quote': '“Smooth interactions and instant feedback make ordering as light as a morning coffee.”',
-  'team.duc.task': 'Codes semantic HTML5, VI/EN switching, menu search/filter, mood picks, the Cart Drawer (localStorage) and contact form validation.',
+  'team.man.task': 'Builds the information architecture (sitemap, page structure) and writes the website content together with Dinh Nguyen.',
+  'team.nguyen.role': 'Information Architecture &amp; Content',
+  'team.nguyen.quote': '“Putting information in the right place lets readers find what they need without guessing.”',
+  'team.nguyen.task': 'Builds the information architecture (sitemap, page structure) and writes the website content together with Ngo Man.',
+  'team.duc.role': 'Content Lead &amp; Report',
+  'team.duc.quote': '“A polished report is how all of the team’s effort gets seen clearly.”',
+  'team.duc.task': 'Owns the overall content and polishes the final report; reviews Dinh Nguyen and Ngo Man’s content and works with Phu Loc to deploy the website.',
   'about.stack.eyebrow': 'Tech stack',
   'about.stack.title': 'Minimal tech, full control of the source code',
-  'about.stack.text': 'No heavy frameworks — everything is built with plain HTML, CSS and JS to stay lightweight and easy to manage.',
+  'about.stack.text': 'No heavy frameworks — everything is built with plain HTML, CSS and JS to stay lightweight and easy to manage. The team shaped the ideas and information architecture by hand; AI assisted with the technical work, while the team still understands and owns all of the source code.',
+  'about.stack.web': 'Web foundations',
+  'about.stack.ai': 'AI technical assistants',
   'about.cta.detail': 'Discover the coffee bean story',
   'about.cta.menu': 'See the Menu &amp; Order',
 
@@ -774,7 +776,7 @@ const EN = {
   'detail.cta': 'Choose your cup on the Menu',
 
   /* Thực đơn */
-  'menu.hero.eyebrow': '9 drinks • 4 bean packs • No account needed',
+  'menu.hero.eyebrow': 'Local drinks • 4 bean packs • No account needed',
   'menu.hero.title': 'The Ban Sac Viet Menu',
   'menu.hero.text': 'Choose by mood, search by flavour or browse each group. Tap any item to customise it to your taste.',
   'menu.mood.title': 'What do you need today?',
