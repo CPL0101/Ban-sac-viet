@@ -113,7 +113,7 @@ const PRODUCTS = [
     img: 'assets/images/menu/mon-1.jpg',
     name: { vi: 'Cà phê Đen', en: 'Black Coffee' },
     prices: { M: 35000, L: 42000 },
-    badges: ['signature'],
+    badges: ['best'],
     profile: { bitter: 4, acid: 1, sweet: 3, body: 5 },
     sweetType: 'after',
     bean: { vi: '100% Fine Robusta Honey Krông Năng, rang đậm vừa: đậm đà, thơm cacao/socola đen, hậu ngọt sâu.', en: '100% Honey-processed Fine Robusta from Krong Nang, medium-dark roast: bold, with cocoa/dark chocolate aroma and a deep sweet finish.' },
@@ -345,7 +345,7 @@ const PRODUCTS = [
     cat: 4,
     kind: 'bean',
     img: 'assets/images/beans/culi.jpg',
-    name: { vi: 'Hạt Culi Robusta', en: 'Culi Robusta Peaberry Beans' },
+    name: { vi: 'Hạt Culi Liberica', en: 'Culi Liberica Peaberry Beans' },
     prices: { '250g': 135000, '500g': 250000 },
     badges: ['heritage'],
     profile: { bitter: 5, acid: 1, sweet: 2, body: 5 },
@@ -618,7 +618,7 @@ const EN = {
   'footer.about': 'The journey of native Vietnamese coffee — from the red-soil highlands and the morning mist of Cau Dat to the slow phin rhythm of the city. Final project for Basic Web Design — Group 5.',
   'footer.visit': 'Visit us',
   'footer.hours': 'Open 07:00 – 22:00, every day of the week',
-  'footer.address': '68 Le Thanh Ton, Ben Nghe Ward, District 1, Ho Chi Minh City',
+  'footer.address': '97 Man Thien, Tang Nhon Phu Ward, District 9, Thu Duc City, Ho Chi Minh City',
   'footer.copy': '© 2026 BAN SAC VIET Coffee — Basic Web Design project, Group 5 (D24CQPTTK01-N).',
   'mood.awake': 'Need to wake up',
   'mood.relax': 'Calm &amp; relaxed',
@@ -843,7 +843,7 @@ const EN = {
   'co.ward': 'Ward',
   'co.wardPh': 'E.g. Ben Nghe Ward',
   'co.street': 'House number, street',
-  'co.streetPh': 'E.g. 68 Le Thanh Ton',
+  'co.streetPh': 'E.g. 97 Man Thien',
   'co.payment': 'Payment method',
   'co.cod': 'Cash on delivery',
   'co.codText': 'Pay cash when the drinks arrive.',
@@ -985,7 +985,7 @@ function injectSharedComponents() {
                 </div>
                 <div class="field field--full">
                   <label for="coStreet"><span data-i18n="co.street">Số nhà, tên đường</span> <span class="req">*</span></label>
-                  <input class="input" type="text" id="coStreet" autocomplete="street-address" placeholder="Vd: 68 Lê Thánh Tôn" data-i18n-placeholder="co.streetPh">
+                  <input class="input" type="text" id="coStreet" autocomplete="street-address" placeholder="Vd: 97 Man Thiện" data-i18n-placeholder="co.streetPh">
                   <span class="field__error" data-i18n="co.errStreet">Vui lòng nhập số nhà và tên đường.</span>
                 </div>
               </div>
